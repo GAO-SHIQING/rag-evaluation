@@ -1,0 +1,8720 @@
+[
+  {
+    "category_id": 1,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式正餐",
+    "level3_name": "",
+    "category_name": "高端酒楼",
+    "aliases": [
+      "高端酒楼"
+    ],
+    "keywords": [
+      "高端酒楼",
+      "中式正餐"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 2,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式正餐",
+    "level3_name": "",
+    "category_name": "地方特色菜馆",
+    "aliases": [
+      "地方特色菜",
+      "地方特色菜馆"
+    ],
+    "keywords": [
+      "地方特色菜馆",
+      "中式正餐",
+      "地方特色菜"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 3,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式正餐",
+    "level3_name": "",
+    "category_name": "家常菜馆",
+    "aliases": [
+      "家常菜",
+      "家常菜馆"
+    ],
+    "keywords": [
+      "家常菜馆",
+      "中式正餐",
+      "家常菜"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 4,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式正餐",
+    "level3_name": "",
+    "category_name": "海鲜餐厅",
+    "aliases": [
+      "海鲜",
+      "海鲜餐厅"
+    ],
+    "keywords": [
+      "海鲜餐厅",
+      "中式正餐",
+      "海鲜"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 5,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式正餐",
+    "level3_name": "",
+    "category_name": "素食餐厅",
+    "aliases": [
+      "素食",
+      "素食餐厅"
+    ],
+    "keywords": [
+      "素食餐厅",
+      "中式正餐",
+      "素食"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 6,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式正餐",
+    "level3_name": "",
+    "category_name": "非遗美食门店",
+    "aliases": [
+      "非遗美食",
+      "非遗美食门店"
+    ],
+    "keywords": [
+      "非遗美食门店",
+      "中式正餐",
+      "非遗美食"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 7,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式正餐",
+    "level3_name": "",
+    "category_name": "古风主题中餐厅",
+    "aliases": [
+      "古风主题中",
+      "古风主题中餐厅"
+    ],
+    "keywords": [
+      "古风主题中餐厅",
+      "中式正餐",
+      "古风主题中"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 8,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式正餐",
+    "level3_name": "",
+    "category_name": "茶餐厅",
+    "aliases": [
+      "茶餐厅"
+    ],
+    "keywords": [
+      "茶餐厅",
+      "中式正餐"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 9,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式正餐",
+    "level3_name": "",
+    "category_name": "地域菜系专门店",
+    "aliases": [
+      "地域菜系",
+      "地域菜系专门店"
+    ],
+    "keywords": [
+      "地域菜系专门店",
+      "中式正餐",
+      "地域菜系"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 10,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式快餐简餐",
+    "level3_name": "",
+    "category_name": "面馆",
+    "aliases": [
+      "面馆"
+    ],
+    "keywords": [
+      "面馆",
+      "中式快餐简餐"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 11,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式快餐简餐",
+    "level3_name": "",
+    "category_name": "包子粥铺",
+    "aliases": [
+      "包子粥铺"
+    ],
+    "keywords": [
+      "包子粥铺",
+      "中式快餐简餐"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 12,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式快餐简餐",
+    "level3_name": "",
+    "category_name": "卤味熟食店",
+    "aliases": [
+      "卤味熟食",
+      "卤味熟食店"
+    ],
+    "keywords": [
+      "卤味熟食店",
+      "中式快餐简餐",
+      "卤味熟食"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 13,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式快餐简餐",
+    "level3_name": "",
+    "category_name": "中式快餐店",
+    "aliases": [
+      "中式快餐",
+      "中式快餐店"
+    ],
+    "keywords": [
+      "中式快餐店",
+      "中式快餐简餐",
+      "中式快餐"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 14,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式快餐简餐",
+    "level3_name": "",
+    "category_name": "盖码饭/煲仔饭店",
+    "aliases": [
+      "盖码饭/煲仔饭",
+      "盖码饭",
+      "煲仔饭",
+      "煲仔饭店"
+    ],
+    "keywords": [
+      "盖码饭",
+      "煲仔饭店",
+      "中式快餐简餐",
+      "盖码饭/煲仔饭",
+      "煲仔饭"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 15,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式快餐简餐",
+    "level3_name": "",
+    "category_name": "麻辣烫/麻辣香锅店",
+    "aliases": [
+      "麻辣烫/麻辣香锅",
+      "麻辣烫",
+      "麻辣香锅",
+      "麻辣香锅店"
+    ],
+    "keywords": [
+      "麻辣烫",
+      "麻辣香锅店",
+      "中式快餐简餐",
+      "麻辣烫/麻辣香锅",
+      "麻辣香锅"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 16,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式快餐简餐",
+    "level3_name": "",
+    "category_name": "预制菜体验店",
+    "aliases": [
+      "预制菜体验",
+      "预制菜体验店"
+    ],
+    "keywords": [
+      "预制菜体验店",
+      "中式快餐简餐",
+      "预制菜体验"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 17,
+    "level1_name": "餐饮行业",
+    "level2_name": "中式快餐简餐",
+    "level3_name": "",
+    "category_name": "社区便民快餐店",
+    "aliases": [
+      "社区便民快餐",
+      "社区便民快餐店"
+    ],
+    "keywords": [
+      "社区便民快餐店",
+      "中式快餐简餐",
+      "社区便民快餐"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 18,
+    "level1_name": "餐饮行业",
+    "level2_name": "火锅烧烤类",
+    "level3_name": "",
+    "category_name": "火锅店",
+    "aliases": [
+      "火锅",
+      "火锅店"
+    ],
+    "keywords": [
+      "火锅店",
+      "火锅烧烤类",
+      "火锅",
+      "锅底",
+      "涮菜",
+      "蘸料",
+      "聚餐",
+      "烤串",
+      "羊肉串",
+      "炭烤",
+      "夜宵"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 19,
+    "level1_name": "餐饮行业",
+    "level2_name": "火锅烧烤类",
+    "level3_name": "",
+    "category_name": "串串香店",
+    "aliases": [
+      "串串香",
+      "串串香店"
+    ],
+    "keywords": [
+      "串串香店",
+      "火锅烧烤类",
+      "串串香",
+      "锅底",
+      "涮菜",
+      "蘸料",
+      "聚餐",
+      "烤串",
+      "羊肉串",
+      "炭烤",
+      "夜宵"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 20,
+    "level1_name": "餐饮行业",
+    "level2_name": "火锅烧烤类",
+    "level3_name": "",
+    "category_name": "烤肉店",
+    "aliases": [
+      "烤肉",
+      "烤肉店"
+    ],
+    "keywords": [
+      "烤肉店",
+      "火锅烧烤类",
+      "烤肉",
+      "锅底",
+      "涮菜",
+      "蘸料",
+      "聚餐",
+      "烤串",
+      "羊肉串",
+      "炭烤",
+      "夜宵",
+      "烧肉",
+      "五花肉",
+      "自助烤肉"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 21,
+    "level1_name": "餐饮行业",
+    "level2_name": "火锅烧烤类",
+    "level3_name": "",
+    "category_name": "烧烤店",
+    "aliases": [
+      "烧烤",
+      "烧烤店"
+    ],
+    "keywords": [
+      "烧烤店",
+      "火锅烧烤类",
+      "烧烤",
+      "锅底",
+      "涮菜",
+      "蘸料",
+      "聚餐",
+      "烤串",
+      "羊肉串",
+      "炭烤",
+      "夜宵"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 22,
+    "level1_name": "餐饮行业",
+    "level2_name": "火锅烧烤类",
+    "level3_name": "",
+    "category_name": "烤鱼店",
+    "aliases": [
+      "烤鱼",
+      "烤鱼店"
+    ],
+    "keywords": [
+      "烤鱼店",
+      "火锅烧烤类",
+      "烤鱼",
+      "锅底",
+      "涮菜",
+      "蘸料",
+      "聚餐",
+      "烤串",
+      "羊肉串",
+      "炭烤",
+      "夜宵"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 23,
+    "level1_name": "餐饮行业",
+    "level2_name": "火锅烧烤类",
+    "level3_name": "",
+    "category_name": "铁锅炖门店",
+    "aliases": [
+      "铁锅炖",
+      "铁锅炖门店"
+    ],
+    "keywords": [
+      "铁锅炖门店",
+      "火锅烧烤类",
+      "铁锅炖",
+      "锅底",
+      "涮菜",
+      "蘸料",
+      "聚餐",
+      "烤串",
+      "羊肉串",
+      "炭烤",
+      "夜宵"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 24,
+    "level1_name": "餐饮行业",
+    "level2_name": "火锅烧烤类",
+    "level3_name": "",
+    "category_name": "牛蛙/小龙虾专门店",
+    "aliases": [
+      "牛蛙/小龙虾",
+      "牛蛙",
+      "小龙虾",
+      "小龙虾专门店"
+    ],
+    "keywords": [
+      "牛蛙",
+      "小龙虾专门店",
+      "火锅烧烤类",
+      "牛蛙/小龙虾",
+      "小龙虾",
+      "锅底",
+      "涮菜",
+      "蘸料",
+      "聚餐",
+      "烤串",
+      "羊肉串",
+      "炭烤",
+      "夜宵"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 25,
+    "level1_name": "餐饮行业",
+    "level2_name": "西式餐饮",
+    "level3_name": "",
+    "category_name": "西式快餐店",
+    "aliases": [
+      "西式快餐",
+      "西式快餐店"
+    ],
+    "keywords": [
+      "西式快餐店",
+      "西式餐饮",
+      "西式快餐"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 26,
+    "level1_name": "餐饮行业",
+    "level2_name": "西式餐饮",
+    "level3_name": "",
+    "category_name": "牛排馆",
+    "aliases": [
+      "牛排",
+      "牛排馆"
+    ],
+    "keywords": [
+      "牛排馆",
+      "西式餐饮",
+      "牛排"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 27,
+    "level1_name": "餐饮行业",
+    "level2_name": "西式餐饮",
+    "level3_name": "",
+    "category_name": "意式餐厅",
+    "aliases": [
+      "意式",
+      "意式餐厅"
+    ],
+    "keywords": [
+      "意式餐厅",
+      "西式餐饮",
+      "意式"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 28,
+    "level1_name": "餐饮行业",
+    "level2_name": "西式餐饮",
+    "level3_name": "",
+    "category_name": "法式餐厅",
+    "aliases": [
+      "法式",
+      "法式餐厅"
+    ],
+    "keywords": [
+      "法式餐厅",
+      "西式餐饮",
+      "法式"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 29,
+    "level1_name": "餐饮行业",
+    "level2_name": "西式餐饮",
+    "level3_name": "",
+    "category_name": "美式汉堡店",
+    "aliases": [
+      "美式汉堡",
+      "美式汉堡店"
+    ],
+    "keywords": [
+      "美式汉堡店",
+      "西式餐饮",
+      "美式汉堡"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 30,
+    "level1_name": "餐饮行业",
+    "level2_name": "西式餐饮",
+    "level3_name": "",
+    "category_name": "轻食沙拉店",
+    "aliases": [
+      "轻食沙拉",
+      "轻食沙拉店"
+    ],
+    "keywords": [
+      "轻食沙拉店",
+      "西式餐饮",
+      "轻食沙拉"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 31,
+    "level1_name": "餐饮行业",
+    "level2_name": "西式餐饮",
+    "level3_name": "",
+    "category_name": "简餐店",
+    "aliases": [
+      "简餐",
+      "简餐店"
+    ],
+    "keywords": [
+      "简餐店",
+      "西式餐饮",
+      "简餐"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 32,
+    "level1_name": "餐饮行业",
+    "level2_name": "西式餐饮",
+    "level3_name": "",
+    "category_name": "披萨店",
+    "aliases": [
+      "披萨",
+      "披萨店"
+    ],
+    "keywords": [
+      "披萨店",
+      "西式餐饮",
+      "披萨"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 33,
+    "level1_name": "餐饮行业",
+    "level2_name": "异国特色餐饮",
+    "level3_name": "",
+    "category_name": "日料店",
+    "aliases": [
+      "日料",
+      "日料店"
+    ],
+    "keywords": [
+      "日料店",
+      "异国特色餐饮",
+      "日料"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 34,
+    "level1_name": "餐饮行业",
+    "level2_name": "异国特色餐饮",
+    "level3_name": "",
+    "category_name": "韩餐店",
+    "aliases": [
+      "韩餐",
+      "韩餐店"
+    ],
+    "keywords": [
+      "韩餐店",
+      "异国特色餐饮",
+      "韩餐"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 35,
+    "level1_name": "餐饮行业",
+    "level2_name": "异国特色餐饮",
+    "level3_name": "",
+    "category_name": "东南亚料理店",
+    "aliases": [
+      "东南亚料理",
+      "东南亚料理店"
+    ],
+    "keywords": [
+      "东南亚料理店",
+      "异国特色餐饮",
+      "东南亚料理"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 36,
+    "level1_name": "餐饮行业",
+    "level2_name": "异国特色餐饮",
+    "level3_name": "",
+    "category_name": "拉美/中东/印度特色餐厅",
+    "aliases": [
+      "拉美/中东/印度特色",
+      "拉美",
+      "中东",
+      "印度特色",
+      "印度特色餐厅"
+    ],
+    "keywords": [
+      "拉美",
+      "中东",
+      "印度特色餐厅",
+      "异国特色餐饮",
+      "拉美/中东/印度特色",
+      "印度特色"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 37,
+    "level1_name": "餐饮行业",
+    "level2_name": "异国特色餐饮",
+    "level3_name": "",
+    "category_name": "韩式烤肉/炸鸡店",
+    "aliases": [
+      "韩式烤肉/炸鸡",
+      "韩式烤肉",
+      "炸鸡",
+      "炸鸡店"
+    ],
+    "keywords": [
+      "韩式烤肉",
+      "炸鸡店",
+      "异国特色餐饮",
+      "韩式烤肉/炸鸡",
+      "炸鸡",
+      "烧肉",
+      "五花肉",
+      "自助烤肉"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 38,
+    "level1_name": "餐饮行业",
+    "level2_name": "饮品烘焙甜品",
+    "level3_name": "",
+    "category_name": "奶茶店",
+    "aliases": [
+      "奶茶",
+      "奶茶店"
+    ],
+    "keywords": [
+      "奶茶店",
+      "饮品烘焙甜品",
+      "奶茶",
+      "珍珠奶茶",
+      "茶饮",
+      "鲜奶茶",
+      "果茶"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 39,
+    "level1_name": "餐饮行业",
+    "level2_name": "饮品烘焙甜品",
+    "level3_name": "",
+    "category_name": "果茶店",
+    "aliases": [
+      "果茶",
+      "果茶店"
+    ],
+    "keywords": [
+      "果茶店",
+      "饮品烘焙甜品",
+      "果茶",
+      "鲜果茶",
+      "水果茶",
+      "轻饮"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 40,
+    "level1_name": "餐饮行业",
+    "level2_name": "饮品烘焙甜品",
+    "level3_name": "",
+    "category_name": "鲜榨果汁店",
+    "aliases": [
+      "鲜榨果汁",
+      "鲜榨果汁店"
+    ],
+    "keywords": [
+      "鲜榨果汁店",
+      "饮品烘焙甜品",
+      "鲜榨果汁"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 41,
+    "level1_name": "餐饮行业",
+    "level2_name": "饮品烘焙甜品",
+    "level3_name": "",
+    "category_name": "咖啡店",
+    "aliases": [
+      "咖啡",
+      "咖啡店"
+    ],
+    "keywords": [
+      "咖啡店",
+      "饮品烘焙甜品",
+      "咖啡",
+      "美式",
+      "拿铁",
+      "卡布奇诺",
+      "手冲",
+      "咖啡豆"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 42,
+    "level1_name": "餐饮行业",
+    "level2_name": "饮品烘焙甜品",
+    "level3_name": "",
+    "category_name": "新中式茶馆",
+    "aliases": [
+      "新中式茶",
+      "新中式茶馆"
+    ],
+    "keywords": [
+      "新中式茶馆",
+      "饮品烘焙甜品",
+      "新中式茶"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 43,
+    "level1_name": "餐饮行业",
+    "level2_name": "饮品烘焙甜品",
+    "level3_name": "",
+    "category_name": "甜品店",
+    "aliases": [
+      "甜品",
+      "甜品店"
+    ],
+    "keywords": [
+      "甜品店",
+      "饮品烘焙甜品",
+      "甜品"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 44,
+    "level1_name": "餐饮行业",
+    "level2_name": "饮品烘焙甜品",
+    "level3_name": "",
+    "category_name": "冰淇淋店",
+    "aliases": [
+      "冰淇淋",
+      "冰淇淋店"
+    ],
+    "keywords": [
+      "冰淇淋店",
+      "饮品烘焙甜品",
+      "冰淇淋"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 45,
+    "level1_name": "餐饮行业",
+    "level2_name": "饮品烘焙甜品",
+    "level3_name": "",
+    "category_name": "酸奶店",
+    "aliases": [
+      "酸奶",
+      "酸奶店"
+    ],
+    "keywords": [
+      "酸奶店",
+      "饮品烘焙甜品",
+      "酸奶"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 46,
+    "level1_name": "餐饮行业",
+    "level2_name": "饮品烘焙甜品",
+    "level3_name": "",
+    "category_name": "烘焙坊",
+    "aliases": [
+      "烘焙坊"
+    ],
+    "keywords": [
+      "烘焙坊",
+      "饮品烘焙甜品"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 47,
+    "level1_name": "餐饮行业",
+    "level2_name": "饮品烘焙甜品",
+    "level3_name": "",
+    "category_name": "面包店",
+    "aliases": [
+      "面包",
+      "面包店"
+    ],
+    "keywords": [
+      "面包店",
+      "饮品烘焙甜品",
+      "面包"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 48,
+    "level1_name": "餐饮行业",
+    "level2_name": "饮品烘焙甜品",
+    "level3_name": "",
+    "category_name": "糖水铺",
+    "aliases": [
+      "糖水铺"
+    ],
+    "keywords": [
+      "糖水铺",
+      "饮品烘焙甜品"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 49,
+    "level1_name": "餐饮行业",
+    "level2_name": "场景化特色餐饮",
+    "level3_name": "",
+    "category_name": "景区主题饭店",
+    "aliases": [
+      "景区主题饭",
+      "景区主题饭店"
+    ],
+    "keywords": [
+      "景区主题饭店",
+      "场景化特色餐饮",
+      "景区主题饭"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 50,
+    "level1_name": "餐饮行业",
+    "level2_name": "场景化特色餐饮",
+    "level3_name": "",
+    "category_name": "网红打卡餐厅",
+    "aliases": [
+      "网红打卡",
+      "网红打卡餐厅"
+    ],
+    "keywords": [
+      "网红打卡餐厅",
+      "场景化特色餐饮",
+      "网红打卡"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 51,
+    "level1_name": "餐饮行业",
+    "level2_name": "场景化特色餐饮",
+    "level3_name": "",
+    "category_name": "电竞主题餐厅",
+    "aliases": [
+      "电竞主题",
+      "电竞主题餐厅"
+    ],
+    "keywords": [
+      "电竞主题餐厅",
+      "场景化特色餐饮",
+      "电竞主题",
+      "比赛",
+      "开黑",
+      "游戏",
+      "对战"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 52,
+    "level1_name": "餐饮行业",
+    "level2_name": "场景化特色餐饮",
+    "level3_name": "",
+    "category_name": "宠物友好餐厅",
+    "aliases": [
+      "宠物友好",
+      "宠物友好餐厅"
+    ],
+    "keywords": [
+      "宠物友好餐厅",
+      "场景化特色餐饮",
+      "宠物友好"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 53,
+    "level1_name": "餐饮行业",
+    "level2_name": "场景化特色餐饮",
+    "level3_name": "",
+    "category_name": "沉浸式主题餐厅",
+    "aliases": [
+      "沉浸式主题",
+      "沉浸式主题餐厅"
+    ],
+    "keywords": [
+      "沉浸式主题餐厅",
+      "场景化特色餐饮",
+      "沉浸式主题"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 54,
+    "level1_name": "餐饮行业",
+    "level2_name": "场景化特色餐饮",
+    "level3_name": "",
+    "category_name": "露营风主题餐厅",
+    "aliases": [
+      "露营风主题",
+      "露营风主题餐厅"
+    ],
+    "keywords": [
+      "露营风主题餐厅",
+      "场景化特色餐饮",
+      "露营风主题"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 55,
+    "level1_name": "餐饮行业",
+    "level2_name": "场景化特色餐饮",
+    "level3_name": "",
+    "category_name": "市集档口/流动餐车",
+    "aliases": [
+      "市集档口",
+      "流动餐车"
+    ],
+    "keywords": [
+      "市集档口",
+      "流动餐车",
+      "场景化特色餐饮"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 56,
+    "level1_name": "餐饮行业",
+    "level2_name": "场景化特色餐饮",
+    "level3_name": "",
+    "category_name": "夜市小吃摊位",
+    "aliases": [
+      "夜市小吃摊位"
+    ],
+    "keywords": [
+      "夜市小吃摊位",
+      "场景化特色餐饮"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 57,
+    "level1_name": "餐饮行业",
+    "level2_name": "场景化特色餐饮",
+    "level3_name": "",
+    "category_name": "外卖档口店",
+    "aliases": [
+      "外卖档口",
+      "外卖档口店"
+    ],
+    "keywords": [
+      "外卖档口店",
+      "场景化特色餐饮",
+      "外卖档口"
+    ],
+    "scene_words": [
+      "到店消费",
+      "堂食",
+      "外卖"
+    ]
+  },
+  {
+    "category_id": 58,
+    "level1_name": "住宿行业",
+    "level2_name": "标准化酒店",
+    "level3_name": "",
+    "category_name": "星级酒店",
+    "aliases": [
+      "星级",
+      "星级酒店"
+    ],
+    "keywords": [
+      "星级酒店",
+      "标准化酒店",
+      "星级",
+      "住宿",
+      "客房",
+      "前台",
+      "入住"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 59,
+    "level1_name": "住宿行业",
+    "level2_name": "标准化酒店",
+    "level3_name": "",
+    "category_name": "商务酒店",
+    "aliases": [
+      "商务",
+      "商务酒店"
+    ],
+    "keywords": [
+      "商务酒店",
+      "标准化酒店",
+      "商务",
+      "住宿",
+      "客房",
+      "前台",
+      "入住"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 60,
+    "level1_name": "住宿行业",
+    "level2_name": "标准化酒店",
+    "level3_name": "",
+    "category_name": "快捷连锁酒店",
+    "aliases": [
+      "快捷连锁",
+      "快捷连锁酒店"
+    ],
+    "keywords": [
+      "快捷连锁酒店",
+      "标准化酒店",
+      "快捷连锁",
+      "住宿",
+      "客房",
+      "前台",
+      "入住"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 61,
+    "level1_name": "住宿行业",
+    "level2_name": "标准化酒店",
+    "level3_name": "",
+    "category_name": "精品酒店",
+    "aliases": [
+      "精品",
+      "精品酒店"
+    ],
+    "keywords": [
+      "精品酒店",
+      "标准化酒店",
+      "精品",
+      "住宿",
+      "客房",
+      "前台",
+      "入住"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 62,
+    "level1_name": "住宿行业",
+    "level2_name": "标准化酒店",
+    "level3_name": "",
+    "category_name": "电竞酒店",
+    "aliases": [
+      "电竞",
+      "电竞酒店"
+    ],
+    "keywords": [
+      "电竞酒店",
+      "标准化酒店",
+      "电竞",
+      "住宿",
+      "客房",
+      "前台",
+      "入住",
+      "比赛",
+      "开黑",
+      "游戏",
+      "对战"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 63,
+    "level1_name": "住宿行业",
+    "level2_name": "标准化酒店",
+    "level3_name": "",
+    "category_name": "主题酒店",
+    "aliases": [
+      "主题",
+      "主题酒店"
+    ],
+    "keywords": [
+      "主题酒店",
+      "标准化酒店",
+      "主题",
+      "住宿",
+      "客房",
+      "前台",
+      "入住"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 64,
+    "level1_name": "住宿行业",
+    "level2_name": "标准化酒店",
+    "level3_name": "",
+    "category_name": "度假酒店",
+    "aliases": [
+      "度假",
+      "度假酒店"
+    ],
+    "keywords": [
+      "度假酒店",
+      "标准化酒店",
+      "度假",
+      "住宿",
+      "客房",
+      "前台",
+      "入住"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 65,
+    "level1_name": "住宿行业",
+    "level2_name": "标准化酒店",
+    "level3_name": "",
+    "category_name": "温泉酒店",
+    "aliases": [
+      "温泉",
+      "温泉酒店"
+    ],
+    "keywords": [
+      "温泉酒店",
+      "标准化酒店",
+      "温泉",
+      "住宿",
+      "客房",
+      "前台",
+      "入住"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 66,
+    "level1_name": "住宿行业",
+    "level2_name": "特色非标住宿",
+    "level3_name": "",
+    "category_name": "民宿",
+    "aliases": [
+      "民宿"
+    ],
+    "keywords": [
+      "民宿",
+      "特色非标住宿",
+      "短住",
+      "度假",
+      "房源",
+      "入住"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 67,
+    "level1_name": "住宿行业",
+    "level2_name": "特色非标住宿",
+    "level3_name": "",
+    "category_name": "客栈",
+    "aliases": [
+      "客栈"
+    ],
+    "keywords": [
+      "客栈",
+      "特色非标住宿"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 68,
+    "level1_name": "住宿行业",
+    "level2_name": "特色非标住宿",
+    "level3_name": "",
+    "category_name": "青年旅舍",
+    "aliases": [
+      "青年旅舍"
+    ],
+    "keywords": [
+      "青年旅舍",
+      "特色非标住宿"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 69,
+    "level1_name": "住宿行业",
+    "level2_name": "特色非标住宿",
+    "level3_name": "",
+    "category_name": "露营地服务中心",
+    "aliases": [
+      "露营地",
+      "露营地服务中心"
+    ],
+    "keywords": [
+      "露营地服务中心",
+      "特色非标住宿",
+      "露营地"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 70,
+    "level1_name": "住宿行业",
+    "level2_name": "特色非标住宿",
+    "level3_name": "",
+    "category_name": "度假村",
+    "aliases": [
+      "度假村"
+    ],
+    "keywords": [
+      "度假村",
+      "特色非标住宿"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 71,
+    "level1_name": "住宿行业",
+    "level2_name": "特色非标住宿",
+    "level3_name": "",
+    "category_name": "乡村民宿",
+    "aliases": [
+      "乡村民宿"
+    ],
+    "keywords": [
+      "乡村民宿",
+      "特色非标住宿",
+      "短住",
+      "度假",
+      "房源",
+      "入住"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 72,
+    "level1_name": "住宿行业",
+    "level2_name": "特色非标住宿",
+    "level3_name": "",
+    "category_name": "网红特色民宿",
+    "aliases": [
+      "网红特色民宿"
+    ],
+    "keywords": [
+      "网红特色民宿",
+      "特色非标住宿",
+      "短住",
+      "度假",
+      "房源",
+      "入住"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 73,
+    "level1_name": "住宿行业",
+    "level2_name": "特色非标住宿",
+    "level3_name": "",
+    "category_name": "房车营地",
+    "aliases": [
+      "房车营地"
+    ],
+    "keywords": [
+      "房车营地",
+      "特色非标住宿"
+    ],
+    "scene_words": [
+      "预订入住",
+      "到店住宿",
+      "过夜服务"
+    ]
+  },
+  {
+    "category_id": 74,
+    "level1_name": "零售行业",
+    "level2_name": "综合商超便利",
+    "level3_name": "",
+    "category_name": "综合超市",
+    "aliases": [
+      "综合",
+      "综合超市"
+    ],
+    "keywords": [
+      "综合超市",
+      "综合商超便利",
+      "综合",
+      "日用",
+      "快消",
+      "购物",
+      "零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 75,
+    "level1_name": "零售行业",
+    "level2_name": "综合商超便利",
+    "level3_name": "",
+    "category_name": "社区超市",
+    "aliases": [
+      "社区",
+      "社区超市"
+    ],
+    "keywords": [
+      "社区超市",
+      "综合商超便利",
+      "社区",
+      "日用",
+      "快消",
+      "购物",
+      "零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 76,
+    "level1_name": "零售行业",
+    "level2_name": "综合商超便利",
+    "level3_name": "",
+    "category_name": "仓储式超市",
+    "aliases": [
+      "仓储式",
+      "仓储式超市"
+    ],
+    "keywords": [
+      "仓储式超市",
+      "综合商超便利",
+      "仓储式",
+      "日用",
+      "快消",
+      "购物",
+      "零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 77,
+    "level1_name": "零售行业",
+    "level2_name": "综合商超便利",
+    "level3_name": "",
+    "category_name": "折扣超市",
+    "aliases": [
+      "折扣",
+      "折扣超市"
+    ],
+    "keywords": [
+      "折扣超市",
+      "综合商超便利",
+      "折扣",
+      "日用",
+      "快消",
+      "购物",
+      "零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 78,
+    "level1_name": "零售行业",
+    "level2_name": "综合商超便利",
+    "level3_name": "",
+    "category_name": "24小时便利店",
+    "aliases": [
+      "24小时便利",
+      "24小时便利店"
+    ],
+    "keywords": [
+      "24小时便利店",
+      "综合商超便利",
+      "24小时便利"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 79,
+    "level1_name": "零售行业",
+    "level2_name": "综合商超便利",
+    "level3_name": "",
+    "category_name": "社区便民店",
+    "aliases": [
+      "社区便民",
+      "社区便民店"
+    ],
+    "keywords": [
+      "社区便民店",
+      "综合商超便利",
+      "社区便民"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 80,
+    "level1_name": "零售行业",
+    "level2_name": "综合商超便利",
+    "level3_name": "",
+    "category_name": "校园超市",
+    "aliases": [
+      "校园",
+      "校园超市"
+    ],
+    "keywords": [
+      "校园超市",
+      "综合商超便利",
+      "校园",
+      "日用",
+      "快消",
+      "购物",
+      "零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 81,
+    "level1_name": "零售行业",
+    "level2_name": "综合商超便利",
+    "level3_name": "",
+    "category_name": "景区超市",
+    "aliases": [
+      "景区",
+      "景区超市"
+    ],
+    "keywords": [
+      "景区超市",
+      "综合商超便利",
+      "景区",
+      "日用",
+      "快消",
+      "购物",
+      "零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 82,
+    "level1_name": "零售行业",
+    "level2_name": "综合商超便利",
+    "level3_name": "",
+    "category_name": "无人零售超市",
+    "aliases": [
+      "无人零售",
+      "无人零售超市"
+    ],
+    "keywords": [
+      "无人零售超市",
+      "综合商超便利",
+      "无人零售",
+      "日用",
+      "快消",
+      "购物",
+      "零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 83,
+    "level1_name": "零售行业",
+    "level2_name": "生鲜农副零售",
+    "level3_name": "",
+    "category_name": "生鲜超市",
+    "aliases": [
+      "生鲜",
+      "生鲜超市"
+    ],
+    "keywords": [
+      "生鲜超市",
+      "生鲜农副零售",
+      "生鲜",
+      "日用",
+      "快消",
+      "购物",
+      "零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 84,
+    "level1_name": "零售行业",
+    "level2_name": "生鲜农副零售",
+    "level3_name": "",
+    "category_name": "水果蔬菜店",
+    "aliases": [
+      "水果蔬菜",
+      "水果蔬菜店"
+    ],
+    "keywords": [
+      "水果蔬菜店",
+      "生鲜农副零售",
+      "水果蔬菜"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 85,
+    "level1_name": "零售行业",
+    "level2_name": "生鲜农副零售",
+    "level3_name": "",
+    "category_name": "肉禽水产店",
+    "aliases": [
+      "肉禽水产",
+      "肉禽水产店"
+    ],
+    "keywords": [
+      "肉禽水产店",
+      "生鲜农副零售",
+      "肉禽水产"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 86,
+    "level1_name": "零售行业",
+    "level2_name": "生鲜农副零售",
+    "level3_name": "",
+    "category_name": "粮油副食店",
+    "aliases": [
+      "粮油副食",
+      "粮油副食店"
+    ],
+    "keywords": [
+      "粮油副食店",
+      "生鲜农副零售",
+      "粮油副食"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 87,
+    "level1_name": "零售行业",
+    "level2_name": "生鲜农副零售",
+    "level3_name": "",
+    "category_name": "熟食卤味店",
+    "aliases": [
+      "熟食卤味",
+      "熟食卤味店"
+    ],
+    "keywords": [
+      "熟食卤味店",
+      "生鲜农副零售",
+      "熟食卤味"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 88,
+    "level1_name": "零售行业",
+    "level2_name": "生鲜农副零售",
+    "level3_name": "",
+    "category_name": "特产专卖店",
+    "aliases": [
+      "特产",
+      "特产专卖店"
+    ],
+    "keywords": [
+      "特产专卖店",
+      "生鲜农副零售",
+      "特产"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 89,
+    "level1_name": "零售行业",
+    "level2_name": "生鲜农副零售",
+    "level3_name": "",
+    "category_name": "农贸市场档口",
+    "aliases": [
+      "农贸市场档口"
+    ],
+    "keywords": [
+      "农贸市场档口",
+      "生鲜农副零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 90,
+    "level1_name": "零售行业",
+    "level2_name": "生鲜农副零售",
+    "level3_name": "",
+    "category_name": "冻品专卖店",
+    "aliases": [
+      "冻品",
+      "冻品专卖店"
+    ],
+    "keywords": [
+      "冻品专卖店",
+      "生鲜农副零售",
+      "冻品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 91,
+    "level1_name": "零售行业",
+    "level2_name": "生鲜农副零售",
+    "level3_name": "",
+    "category_name": "南北干货店",
+    "aliases": [
+      "南北干货",
+      "南北干货店"
+    ],
+    "keywords": [
+      "南北干货店",
+      "生鲜农副零售",
+      "南北干货"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 92,
+    "level1_name": "零售行业",
+    "level2_name": "日用百货零售",
+    "level3_name": "",
+    "category_name": "日用杂货店",
+    "aliases": [
+      "日用杂货",
+      "日用杂货店"
+    ],
+    "keywords": [
+      "日用杂货店",
+      "日用百货零售",
+      "日用杂货"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 93,
+    "level1_name": "零售行业",
+    "level2_name": "日用百货零售",
+    "level3_name": "",
+    "category_name": "文具办公用品店",
+    "aliases": [
+      "文具办公用品",
+      "文具办公用品店"
+    ],
+    "keywords": [
+      "文具办公用品店",
+      "日用百货零售",
+      "文具办公用品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 94,
+    "level1_name": "零售行业",
+    "level2_name": "日用百货零售",
+    "level3_name": "",
+    "category_name": "劳保用品店",
+    "aliases": [
+      "劳保用品",
+      "劳保用品店"
+    ],
+    "keywords": [
+      "劳保用品店",
+      "日用百货零售",
+      "劳保用品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 95,
+    "level1_name": "零售行业",
+    "level2_name": "日用百货零售",
+    "level3_name": "",
+    "category_name": "五金日杂店",
+    "aliases": [
+      "五金日杂",
+      "五金日杂店"
+    ],
+    "keywords": [
+      "五金日杂店",
+      "日用百货零售",
+      "五金日杂"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 96,
+    "level1_name": "零售行业",
+    "level2_name": "日用百货零售",
+    "level3_name": "",
+    "category_name": "日化用品店",
+    "aliases": [
+      "日化用品",
+      "日化用品店"
+    ],
+    "keywords": [
+      "日化用品店",
+      "日用百货零售",
+      "日化用品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 97,
+    "level1_name": "零售行业",
+    "level2_name": "日用百货零售",
+    "level3_name": "",
+    "category_name": "玩具店",
+    "aliases": [
+      "玩具",
+      "玩具店"
+    ],
+    "keywords": [
+      "玩具店",
+      "日用百货零售",
+      "玩具"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 98,
+    "level1_name": "零售行业",
+    "level2_name": "日用百货零售",
+    "level3_name": "",
+    "category_name": "母婴用品店",
+    "aliases": [
+      "母婴用品",
+      "母婴用品店"
+    ],
+    "keywords": [
+      "母婴用品店",
+      "日用百货零售",
+      "母婴用品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 99,
+    "level1_name": "零售行业",
+    "level2_name": "日用百货零售",
+    "level3_name": "",
+    "category_name": "宠物用品零售店",
+    "aliases": [
+      "宠物用品零售",
+      "宠物用品零售店"
+    ],
+    "keywords": [
+      "宠物用品零售店",
+      "日用百货零售",
+      "宠物用品零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 100,
+    "level1_name": "零售行业",
+    "level2_name": "日用百货零售",
+    "level3_name": "",
+    "category_name": "礼品饰品店",
+    "aliases": [
+      "礼品饰品",
+      "礼品饰品店"
+    ],
+    "keywords": [
+      "礼品饰品店",
+      "日用百货零售",
+      "礼品饰品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 101,
+    "level1_name": "零售行业",
+    "level2_name": "日用百货零售",
+    "level3_name": "",
+    "category_name": "喜庆用品店",
+    "aliases": [
+      "喜庆用品",
+      "喜庆用品店"
+    ],
+    "keywords": [
+      "喜庆用品店",
+      "日用百货零售",
+      "喜庆用品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 102,
+    "level1_name": "零售行业",
+    "level2_name": "服饰鞋包零售",
+    "level3_name": "",
+    "category_name": "女装店",
+    "aliases": [
+      "女装",
+      "女装店"
+    ],
+    "keywords": [
+      "女装店",
+      "服饰鞋包零售",
+      "女装"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 103,
+    "level1_name": "零售行业",
+    "level2_name": "服饰鞋包零售",
+    "level3_name": "",
+    "category_name": "男装店",
+    "aliases": [
+      "男装",
+      "男装店"
+    ],
+    "keywords": [
+      "男装店",
+      "服饰鞋包零售",
+      "男装"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 104,
+    "level1_name": "零售行业",
+    "level2_name": "服饰鞋包零售",
+    "level3_name": "",
+    "category_name": "童装店",
+    "aliases": [
+      "童装",
+      "童装店"
+    ],
+    "keywords": [
+      "童装店",
+      "服饰鞋包零售",
+      "童装"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 105,
+    "level1_name": "零售行业",
+    "level2_name": "服饰鞋包零售",
+    "level3_name": "",
+    "category_name": "鞋履店",
+    "aliases": [
+      "鞋履",
+      "鞋履店"
+    ],
+    "keywords": [
+      "鞋履店",
+      "服饰鞋包零售",
+      "鞋履"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 106,
+    "level1_name": "零售行业",
+    "level2_name": "服饰鞋包零售",
+    "level3_name": "",
+    "category_name": "箱包店",
+    "aliases": [
+      "箱包",
+      "箱包店"
+    ],
+    "keywords": [
+      "箱包店",
+      "服饰鞋包零售",
+      "箱包"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 107,
+    "level1_name": "零售行业",
+    "level2_name": "服饰鞋包零售",
+    "level3_name": "",
+    "category_name": "运动服饰店",
+    "aliases": [
+      "运动服饰",
+      "运动服饰店"
+    ],
+    "keywords": [
+      "运动服饰店",
+      "服饰鞋包零售",
+      "运动服饰"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 108,
+    "level1_name": "零售行业",
+    "level2_name": "服饰鞋包零售",
+    "level3_name": "",
+    "category_name": "潮牌店",
+    "aliases": [
+      "潮牌",
+      "潮牌店"
+    ],
+    "keywords": [
+      "潮牌店",
+      "服饰鞋包零售",
+      "潮牌"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 109,
+    "level1_name": "零售行业",
+    "level2_name": "服饰鞋包零售",
+    "level3_name": "",
+    "category_name": "设计师品牌集合店",
+    "aliases": [
+      "设计师品牌集合",
+      "设计师品牌集合店"
+    ],
+    "keywords": [
+      "设计师品牌集合店",
+      "服饰鞋包零售",
+      "设计师品牌集合"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 110,
+    "level1_name": "零售行业",
+    "level2_name": "服饰鞋包零售",
+    "level3_name": "",
+    "category_name": "内衣家居服店",
+    "aliases": [
+      "内衣家居服",
+      "内衣家居服店"
+    ],
+    "keywords": [
+      "内衣家居服店",
+      "服饰鞋包零售",
+      "内衣家居服"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 111,
+    "level1_name": "零售行业",
+    "level2_name": "服饰鞋包零售",
+    "level3_name": "",
+    "category_name": "中老年服饰店",
+    "aliases": [
+      "中老年服饰",
+      "中老年服饰店"
+    ],
+    "keywords": [
+      "中老年服饰店",
+      "服饰鞋包零售",
+      "中老年服饰"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 112,
+    "level1_name": "零售行业",
+    "level2_name": "服饰鞋包零售",
+    "level3_name": "",
+    "category_name": "定制服装店",
+    "aliases": [
+      "定制服装",
+      "定制服装店"
+    ],
+    "keywords": [
+      "定制服装店",
+      "服饰鞋包零售",
+      "定制服装"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 113,
+    "level1_name": "零售行业",
+    "level2_name": "美妆护肤零售",
+    "level3_name": "",
+    "category_name": "美妆集合店",
+    "aliases": [
+      "美妆集合",
+      "美妆集合店"
+    ],
+    "keywords": [
+      "美妆集合店",
+      "美妆护肤零售",
+      "美妆集合"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 114,
+    "level1_name": "零售行业",
+    "level2_name": "美妆护肤零售",
+    "level3_name": "",
+    "category_name": "品牌化妆品店",
+    "aliases": [
+      "品牌化妆品",
+      "品牌化妆品店"
+    ],
+    "keywords": [
+      "品牌化妆品店",
+      "美妆护肤零售",
+      "品牌化妆品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 115,
+    "level1_name": "零售行业",
+    "level2_name": "美妆护肤零售",
+    "level3_name": "",
+    "category_name": "护肤专卖店",
+    "aliases": [
+      "护肤",
+      "护肤专卖店"
+    ],
+    "keywords": [
+      "护肤专卖店",
+      "美妆护肤零售",
+      "护肤"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 116,
+    "level1_name": "零售行业",
+    "level2_name": "美妆护肤零售",
+    "level3_name": "",
+    "category_name": "香水香氛馆",
+    "aliases": [
+      "香水香氛",
+      "香水香氛馆"
+    ],
+    "keywords": [
+      "香水香氛馆",
+      "美妆护肤零售",
+      "香水香氛"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 117,
+    "level1_name": "零售行业",
+    "level2_name": "美妆护肤零售",
+    "level3_name": "",
+    "category_name": "彩妆店",
+    "aliases": [
+      "彩妆",
+      "彩妆店"
+    ],
+    "keywords": [
+      "彩妆店",
+      "美妆护肤零售",
+      "彩妆"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 118,
+    "level1_name": "零售行业",
+    "level2_name": "美妆护肤零售",
+    "level3_name": "",
+    "category_name": "美容工具店",
+    "aliases": [
+      "美容工具",
+      "美容工具店"
+    ],
+    "keywords": [
+      "美容工具店",
+      "美妆护肤零售",
+      "美容工具",
+      "护理",
+      "皮肤",
+      "项目",
+      "到店"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 119,
+    "level1_name": "零售行业",
+    "level2_name": "美妆护肤零售",
+    "level3_name": "",
+    "category_name": "国货护肤店",
+    "aliases": [
+      "国货护肤",
+      "国货护肤店"
+    ],
+    "keywords": [
+      "国货护肤店",
+      "美妆护肤零售",
+      "国货护肤"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 120,
+    "level1_name": "零售行业",
+    "level2_name": "美妆护肤零售",
+    "level3_name": "",
+    "category_name": "高端美妆旗舰店",
+    "aliases": [
+      "高端美妆旗舰",
+      "高端美妆旗舰店"
+    ],
+    "keywords": [
+      "高端美妆旗舰店",
+      "美妆护肤零售",
+      "高端美妆旗舰"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 121,
+    "level1_name": "零售行业",
+    "level2_name": "美妆护肤零售",
+    "level3_name": "",
+    "category_name": "进口美妆店",
+    "aliases": [
+      "进口美妆",
+      "进口美妆店"
+    ],
+    "keywords": [
+      "进口美妆店",
+      "美妆护肤零售",
+      "进口美妆"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 122,
+    "level1_name": "零售行业",
+    "level2_name": "珠宝奢品零售",
+    "level3_name": "",
+    "category_name": "黄金珠宝店",
+    "aliases": [
+      "黄金珠宝",
+      "黄金珠宝店"
+    ],
+    "keywords": [
+      "黄金珠宝店",
+      "珠宝奢品零售",
+      "黄金珠宝"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 123,
+    "level1_name": "零售行业",
+    "level2_name": "珠宝奢品零售",
+    "level3_name": "",
+    "category_name": "银饰专卖店",
+    "aliases": [
+      "银饰",
+      "银饰专卖店"
+    ],
+    "keywords": [
+      "银饰专卖店",
+      "珠宝奢品零售",
+      "银饰"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 124,
+    "level1_name": "零售行业",
+    "level2_name": "珠宝奢品零售",
+    "level3_name": "",
+    "category_name": "腕表名表店",
+    "aliases": [
+      "腕表名表",
+      "腕表名表店"
+    ],
+    "keywords": [
+      "腕表名表店",
+      "珠宝奢品零售",
+      "腕表名表"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 125,
+    "level1_name": "零售行业",
+    "level2_name": "珠宝奢品零售",
+    "level3_name": "",
+    "category_name": "奢侈品集合店",
+    "aliases": [
+      "奢侈品集合",
+      "奢侈品集合店"
+    ],
+    "keywords": [
+      "奢侈品集合店",
+      "珠宝奢品零售",
+      "奢侈品集合"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 126,
+    "level1_name": "零售行业",
+    "level2_name": "珠宝奢品零售",
+    "level3_name": "",
+    "category_name": "中古奢品店",
+    "aliases": [
+      "中古奢品",
+      "中古奢品店"
+    ],
+    "keywords": [
+      "中古奢品店",
+      "珠宝奢品零售",
+      "中古奢品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 127,
+    "level1_name": "零售行业",
+    "level2_name": "珠宝奢品零售",
+    "level3_name": "",
+    "category_name": "设计师珠宝店",
+    "aliases": [
+      "设计师珠宝",
+      "设计师珠宝店"
+    ],
+    "keywords": [
+      "设计师珠宝店",
+      "珠宝奢品零售",
+      "设计师珠宝"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 128,
+    "level1_name": "零售行业",
+    "level2_name": "珠宝奢品零售",
+    "level3_name": "",
+    "category_name": "非遗首饰店",
+    "aliases": [
+      "非遗首饰",
+      "非遗首饰店"
+    ],
+    "keywords": [
+      "非遗首饰店",
+      "珠宝奢品零售",
+      "非遗首饰"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 129,
+    "level1_name": "零售行业",
+    "level2_name": "珠宝奢品零售",
+    "level3_name": "",
+    "category_name": "钻石定制店",
+    "aliases": [
+      "钻石定制",
+      "钻石定制店"
+    ],
+    "keywords": [
+      "钻石定制店",
+      "珠宝奢品零售",
+      "钻石定制"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 130,
+    "level1_name": "零售行业",
+    "level2_name": "全屋定制零售",
+    "level3_name": "",
+    "category_name": "全屋定制门店",
+    "aliases": [
+      "全屋定制",
+      "全屋定制门店"
+    ],
+    "keywords": [
+      "全屋定制门店",
+      "全屋定制零售",
+      "全屋定制"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 131,
+    "level1_name": "零售行业",
+    "level2_name": "全屋定制零售",
+    "level3_name": "",
+    "category_name": "整木定制店",
+    "aliases": [
+      "整木定制",
+      "整木定制店"
+    ],
+    "keywords": [
+      "整木定制店",
+      "全屋定制零售",
+      "整木定制"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 132,
+    "level1_name": "零售行业",
+    "level2_name": "全屋定制零售",
+    "level3_name": "",
+    "category_name": "门墙柜一体门店",
+    "aliases": [
+      "门墙柜一体",
+      "门墙柜一体门店"
+    ],
+    "keywords": [
+      "门墙柜一体门店",
+      "全屋定制零售",
+      "门墙柜一体"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 133,
+    "level1_name": "零售行业",
+    "level2_name": "全屋定制零售",
+    "level3_name": "",
+    "category_name": "门窗定制店",
+    "aliases": [
+      "门窗定制",
+      "门窗定制店"
+    ],
+    "keywords": [
+      "门窗定制店",
+      "全屋定制零售",
+      "门窗定制"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 134,
+    "level1_name": "零售行业",
+    "level2_name": "全屋定制零售",
+    "level3_name": "",
+    "category_name": "集成吊顶门店",
+    "aliases": [
+      "集成吊顶",
+      "集成吊顶门店"
+    ],
+    "keywords": [
+      "集成吊顶门店",
+      "全屋定制零售",
+      "集成吊顶"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 135,
+    "level1_name": "零售行业",
+    "level2_name": "建材五金零售",
+    "level3_name": "",
+    "category_name": "建材超市",
+    "aliases": [
+      "建材",
+      "建材超市"
+    ],
+    "keywords": [
+      "建材超市",
+      "建材五金零售",
+      "建材",
+      "日用",
+      "快消",
+      "购物",
+      "零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 136,
+    "level1_name": "零售行业",
+    "level2_name": "建材五金零售",
+    "level3_name": "",
+    "category_name": "板材门店",
+    "aliases": [
+      "板材",
+      "板材门店"
+    ],
+    "keywords": [
+      "板材门店",
+      "建材五金零售",
+      "板材"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 137,
+    "level1_name": "零售行业",
+    "level2_name": "建材五金零售",
+    "level3_name": "",
+    "category_name": "地板木门门店",
+    "aliases": [
+      "地板木门",
+      "地板木门门店"
+    ],
+    "keywords": [
+      "地板木门门店",
+      "建材五金零售",
+      "地板木门"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 138,
+    "level1_name": "零售行业",
+    "level2_name": "建材五金零售",
+    "level3_name": "",
+    "category_name": "涂料壁材店",
+    "aliases": [
+      "涂料壁材",
+      "涂料壁材店"
+    ],
+    "keywords": [
+      "涂料壁材店",
+      "建材五金零售",
+      "涂料壁材"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 139,
+    "level1_name": "零售行业",
+    "level2_name": "建材五金零售",
+    "level3_name": "",
+    "category_name": "五金机电店",
+    "aliases": [
+      "五金机电",
+      "五金机电店"
+    ],
+    "keywords": [
+      "五金机电店",
+      "建材五金零售",
+      "五金机电"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 140,
+    "level1_name": "零售行业",
+    "level2_name": "建材五金零售",
+    "level3_name": "",
+    "category_name": "管材管件店",
+    "aliases": [
+      "管材管件",
+      "管材管件店"
+    ],
+    "keywords": [
+      "管材管件店",
+      "建材五金零售",
+      "管材管件"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 141,
+    "level1_name": "零售行业",
+    "level2_name": "建材五金零售",
+    "level3_name": "",
+    "category_name": "防水保温门店",
+    "aliases": [
+      "防水保温",
+      "防水保温门店"
+    ],
+    "keywords": [
+      "防水保温门店",
+      "建材五金零售",
+      "防水保温"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 142,
+    "level1_name": "零售行业",
+    "level2_name": "建材五金零售",
+    "level3_name": "",
+    "category_name": "水电光建材超市",
+    "aliases": [
+      "水电光建材",
+      "水电光建材超市"
+    ],
+    "keywords": [
+      "水电光建材超市",
+      "建材五金零售",
+      "水电光建材",
+      "日用",
+      "快消",
+      "购物",
+      "零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 143,
+    "level1_name": "零售行业",
+    "level2_name": "建材五金零售",
+    "level3_name": "",
+    "category_name": "工厂直营建材店",
+    "aliases": [
+      "工厂直营建材",
+      "工厂直营建材店"
+    ],
+    "keywords": [
+      "工厂直营建材店",
+      "建材五金零售",
+      "工厂直营建材"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 144,
+    "level1_name": "零售行业",
+    "level2_name": "家居软装零售",
+    "level3_name": "",
+    "category_name": "家纺布艺店",
+    "aliases": [
+      "家纺布艺",
+      "家纺布艺店"
+    ],
+    "keywords": [
+      "家纺布艺店",
+      "家居软装零售",
+      "家纺布艺"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 145,
+    "level1_name": "零售行业",
+    "level2_name": "家居软装零售",
+    "level3_name": "",
+    "category_name": "窗帘墙布门店",
+    "aliases": [
+      "窗帘墙布",
+      "窗帘墙布门店"
+    ],
+    "keywords": [
+      "窗帘墙布门店",
+      "家居软装零售",
+      "窗帘墙布"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 146,
+    "level1_name": "零售行业",
+    "level2_name": "家居软装零售",
+    "level3_name": "",
+    "category_name": "软装设计馆",
+    "aliases": [
+      "软装设计",
+      "软装设计馆"
+    ],
+    "keywords": [
+      "软装设计馆",
+      "家居软装零售",
+      "软装设计"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 147,
+    "level1_name": "零售行业",
+    "level2_name": "家居软装零售",
+    "level3_name": "",
+    "category_name": "家居生活馆",
+    "aliases": [
+      "家居生活",
+      "家居生活馆"
+    ],
+    "keywords": [
+      "家居生活馆",
+      "家居软装零售",
+      "家居生活"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 148,
+    "level1_name": "零售行业",
+    "level2_name": "家居软装零售",
+    "level3_name": "",
+    "category_name": "艺术壁材店",
+    "aliases": [
+      "艺术壁材",
+      "艺术壁材店"
+    ],
+    "keywords": [
+      "艺术壁材店",
+      "家居软装零售",
+      "艺术壁材"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 149,
+    "level1_name": "零售行业",
+    "level2_name": "家居软装零售",
+    "level3_name": "",
+    "category_name": "床上用品店",
+    "aliases": [
+      "床上用品",
+      "床上用品店"
+    ],
+    "keywords": [
+      "床上用品店",
+      "家居软装零售",
+      "床上用品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 150,
+    "level1_name": "零售行业",
+    "level2_name": "家居软装零售",
+    "level3_name": "",
+    "category_name": "婚庆家纺店",
+    "aliases": [
+      "婚庆家纺",
+      "婚庆家纺店"
+    ],
+    "keywords": [
+      "婚庆家纺店",
+      "家居软装零售",
+      "婚庆家纺"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 151,
+    "level1_name": "零售行业",
+    "level2_name": "家居软装零售",
+    "level3_name": "",
+    "category_name": "家居饰品店",
+    "aliases": [
+      "家居饰品",
+      "家居饰品店"
+    ],
+    "keywords": [
+      "家居饰品店",
+      "家居软装零售",
+      "家居饰品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 152,
+    "level1_name": "零售行业",
+    "level2_name": "灯具卫浴零售",
+    "level3_name": "",
+    "category_name": "智能照明门店",
+    "aliases": [
+      "智能照明",
+      "智能照明门店"
+    ],
+    "keywords": [
+      "智能照明门店",
+      "灯具卫浴零售",
+      "智能照明"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 153,
+    "level1_name": "零售行业",
+    "level2_name": "灯具卫浴零售",
+    "level3_name": "",
+    "category_name": "灯饰专卖店",
+    "aliases": [
+      "灯饰",
+      "灯饰专卖店"
+    ],
+    "keywords": [
+      "灯饰专卖店",
+      "灯具卫浴零售",
+      "灯饰"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 154,
+    "level1_name": "零售行业",
+    "level2_name": "灯具卫浴零售",
+    "level3_name": "",
+    "category_name": "开关插座电工店",
+    "aliases": [
+      "开关插座电工",
+      "开关插座电工店"
+    ],
+    "keywords": [
+      "开关插座电工店",
+      "灯具卫浴零售",
+      "开关插座电工"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 155,
+    "level1_name": "零售行业",
+    "level2_name": "灯具卫浴零售",
+    "level3_name": "",
+    "category_name": "工程照明门店",
+    "aliases": [
+      "工程照明",
+      "工程照明门店"
+    ],
+    "keywords": [
+      "工程照明门店",
+      "灯具卫浴零售",
+      "工程照明"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 156,
+    "level1_name": "零售行业",
+    "level2_name": "灯具卫浴零售",
+    "level3_name": "",
+    "category_name": "智能卫浴门店",
+    "aliases": [
+      "智能卫浴",
+      "智能卫浴门店"
+    ],
+    "keywords": [
+      "智能卫浴门店",
+      "灯具卫浴零售",
+      "智能卫浴"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 157,
+    "level1_name": "零售行业",
+    "level2_name": "灯具卫浴零售",
+    "level3_name": "",
+    "category_name": "厨电洁具门店",
+    "aliases": [
+      "厨电洁具",
+      "厨电洁具门店"
+    ],
+    "keywords": [
+      "厨电洁具门店",
+      "灯具卫浴零售",
+      "厨电洁具"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 158,
+    "level1_name": "零售行业",
+    "level2_name": "灯具卫浴零售",
+    "level3_name": "",
+    "category_name": "集成灶门店",
+    "aliases": [
+      "集成灶",
+      "集成灶门店"
+    ],
+    "keywords": [
+      "集成灶门店",
+      "灯具卫浴零售",
+      "集成灶"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 159,
+    "level1_name": "零售行业",
+    "level2_name": "灯具卫浴零售",
+    "level3_name": "",
+    "category_name": "热水器净水设备门店",
+    "aliases": [
+      "热水器净水设备",
+      "热水器净水设备门店"
+    ],
+    "keywords": [
+      "热水器净水设备门店",
+      "灯具卫浴零售",
+      "热水器净水设备"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 160,
+    "level1_name": "零售行业",
+    "level2_name": "智能数码零售",
+    "level3_name": "",
+    "category_name": "手机专卖店",
+    "aliases": [
+      "手机",
+      "手机专卖店"
+    ],
+    "keywords": [
+      "手机专卖店",
+      "智能数码零售",
+      "手机"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 161,
+    "level1_name": "零售行业",
+    "level2_name": "智能数码零售",
+    "level3_name": "",
+    "category_name": "电脑旗舰店",
+    "aliases": [
+      "电脑旗舰",
+      "电脑旗舰店"
+    ],
+    "keywords": [
+      "电脑旗舰店",
+      "智能数码零售",
+      "电脑旗舰"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 162,
+    "level1_name": "零售行业",
+    "level2_name": "智能数码零售",
+    "level3_name": "",
+    "category_name": "数码配件店",
+    "aliases": [
+      "数码配件",
+      "数码配件店"
+    ],
+    "keywords": [
+      "数码配件店",
+      "智能数码零售",
+      "数码配件"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 163,
+    "level1_name": "零售行业",
+    "level2_name": "智能数码零售",
+    "level3_name": "",
+    "category_name": "耳机音响店",
+    "aliases": [
+      "耳机音响",
+      "耳机音响店"
+    ],
+    "keywords": [
+      "耳机音响店",
+      "智能数码零售",
+      "耳机音响"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 164,
+    "level1_name": "零售行业",
+    "level2_name": "智能数码零售",
+    "level3_name": "",
+    "category_name": "潮玩数码店",
+    "aliases": [
+      "潮玩数码",
+      "潮玩数码店"
+    ],
+    "keywords": [
+      "潮玩数码店",
+      "智能数码零售",
+      "潮玩数码"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 165,
+    "level1_name": "零售行业",
+    "level2_name": "智能数码零售",
+    "level3_name": "",
+    "category_name": "办公设备店",
+    "aliases": [
+      "办公设备",
+      "办公设备店"
+    ],
+    "keywords": [
+      "办公设备店",
+      "智能数码零售",
+      "办公设备"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 166,
+    "level1_name": "零售行业",
+    "level2_name": "智能数码零售",
+    "level3_name": "",
+    "category_name": "监控安防门店",
+    "aliases": [
+      "监控安防",
+      "监控安防门店"
+    ],
+    "keywords": [
+      "监控安防门店",
+      "智能数码零售",
+      "监控安防"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 167,
+    "level1_name": "零售行业",
+    "level2_name": "智能数码零售",
+    "level3_name": "",
+    "category_name": "智能穿戴设备店",
+    "aliases": [
+      "智能穿戴设备",
+      "智能穿戴设备店"
+    ],
+    "keywords": [
+      "智能穿戴设备店",
+      "智能数码零售",
+      "智能穿戴设备"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 168,
+    "level1_name": "零售行业",
+    "level2_name": "家电家居零售",
+    "level3_name": "",
+    "category_name": "家电零售店",
+    "aliases": [
+      "家电零售",
+      "家电零售店"
+    ],
+    "keywords": [
+      "家电零售店",
+      "家电家居零售",
+      "家电零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 169,
+    "level1_name": "零售行业",
+    "level2_name": "家电家居零售",
+    "level3_name": "",
+    "category_name": "智能设备体验店",
+    "aliases": [
+      "智能设备体验",
+      "智能设备体验店"
+    ],
+    "keywords": [
+      "智能设备体验店",
+      "家电家居零售",
+      "智能设备体验"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 170,
+    "level1_name": "零售行业",
+    "level2_name": "家电家居零售",
+    "level3_name": "",
+    "category_name": "全屋智能体验馆",
+    "aliases": [
+      "全屋智能",
+      "全屋智能体验馆"
+    ],
+    "keywords": [
+      "全屋智能体验馆",
+      "家电家居零售",
+      "全屋智能"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 171,
+    "level1_name": "零售行业",
+    "level2_name": "家电家居零售",
+    "level3_name": "",
+    "category_name": "小家电专卖店",
+    "aliases": [
+      "小家电",
+      "小家电专卖店"
+    ],
+    "keywords": [
+      "小家电专卖店",
+      "家电家居零售",
+      "小家电"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 172,
+    "level1_name": "零售行业",
+    "level2_name": "家电家居零售",
+    "level3_name": "",
+    "category_name": "影音设备门店",
+    "aliases": [
+      "影音设备",
+      "影音设备门店"
+    ],
+    "keywords": [
+      "影音设备门店",
+      "家电家居零售",
+      "影音设备"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 173,
+    "level1_name": "零售行业",
+    "level2_name": "家电家居零售",
+    "level3_name": "",
+    "category_name": "厨房电器门店",
+    "aliases": [
+      "厨房电器",
+      "厨房电器门店"
+    ],
+    "keywords": [
+      "厨房电器门店",
+      "家电家居零售",
+      "厨房电器"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 174,
+    "level1_name": "零售行业",
+    "level2_name": "文创礼品零售",
+    "level3_name": "",
+    "category_name": "文创集合店",
+    "aliases": [
+      "文创集合",
+      "文创集合店"
+    ],
+    "keywords": [
+      "文创集合店",
+      "文创礼品零售",
+      "文创集合"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 175,
+    "level1_name": "零售行业",
+    "level2_name": "文创礼品零售",
+    "level3_name": "",
+    "category_name": "非遗文创门店",
+    "aliases": [
+      "非遗文创",
+      "非遗文创门店"
+    ],
+    "keywords": [
+      "非遗文创门店",
+      "文创礼品零售",
+      "非遗文创"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 176,
+    "level1_name": "零售行业",
+    "level2_name": "文创礼品零售",
+    "level3_name": "",
+    "category_name": "手工艺品店",
+    "aliases": [
+      "手工艺品",
+      "手工艺品店"
+    ],
+    "keywords": [
+      "手工艺品店",
+      "文创礼品零售",
+      "手工艺品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 177,
+    "level1_name": "零售行业",
+    "level2_name": "文创礼品零售",
+    "level3_name": "",
+    "category_name": "商务礼品定制店",
+    "aliases": [
+      "商务礼品定制",
+      "商务礼品定制店"
+    ],
+    "keywords": [
+      "商务礼品定制店",
+      "文创礼品零售",
+      "商务礼品定制"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 178,
+    "level1_name": "零售行业",
+    "level2_name": "文创礼品零售",
+    "level3_name": "",
+    "category_name": "景区手信店",
+    "aliases": [
+      "景区手信",
+      "景区手信店"
+    ],
+    "keywords": [
+      "景区手信店",
+      "文创礼品零售",
+      "景区手信"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 179,
+    "level1_name": "零售行业",
+    "level2_name": "文创礼品零售",
+    "level3_name": "",
+    "category_name": "国风礼品店",
+    "aliases": [
+      "国风礼品",
+      "国风礼品店"
+    ],
+    "keywords": [
+      "国风礼品店",
+      "文创礼品零售",
+      "国风礼品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 180,
+    "level1_name": "零售行业",
+    "level2_name": "文创礼品零售",
+    "level3_name": "",
+    "category_name": "文房四宝店",
+    "aliases": [
+      "文房四宝",
+      "文房四宝店"
+    ],
+    "keywords": [
+      "文房四宝店",
+      "文创礼品零售",
+      "文房四宝"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 181,
+    "level1_name": "零售行业",
+    "level2_name": "文创礼品零售",
+    "level3_name": "",
+    "category_name": "潮玩手办店",
+    "aliases": [
+      "潮玩手办",
+      "潮玩手办店"
+    ],
+    "keywords": [
+      "潮玩手办店",
+      "文创礼品零售",
+      "潮玩手办"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 182,
+    "level1_name": "零售行业",
+    "level2_name": "图书音像零售",
+    "level3_name": "",
+    "category_name": "民营书店",
+    "aliases": [
+      "民营书",
+      "民营书店"
+    ],
+    "keywords": [
+      "民营书店",
+      "图书音像零售",
+      "民营书"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 183,
+    "level1_name": "零售行业",
+    "level2_name": "图书音像零售",
+    "level3_name": "",
+    "category_name": "教辅书店",
+    "aliases": [
+      "教辅书",
+      "教辅书店"
+    ],
+    "keywords": [
+      "教辅书店",
+      "图书音像零售",
+      "教辅书"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 184,
+    "level1_name": "零售行业",
+    "level2_name": "图书音像零售",
+    "level3_name": "",
+    "category_name": "二手书店",
+    "aliases": [
+      "二手书",
+      "二手书店"
+    ],
+    "keywords": [
+      "二手书店",
+      "图书音像零售",
+      "二手书"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 185,
+    "level1_name": "零售行业",
+    "level2_name": "图书音像零售",
+    "level3_name": "",
+    "category_name": "绘本馆",
+    "aliases": [
+      "绘本",
+      "绘本馆"
+    ],
+    "keywords": [
+      "绘本馆",
+      "图书音像零售",
+      "绘本"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 186,
+    "level1_name": "零售行业",
+    "level2_name": "图书音像零售",
+    "level3_name": "",
+    "category_name": "音像店",
+    "aliases": [
+      "音像",
+      "音像店"
+    ],
+    "keywords": [
+      "音像店",
+      "图书音像零售",
+      "音像"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 187,
+    "level1_name": "零售行业",
+    "level2_name": "图书音像零售",
+    "level3_name": "",
+    "category_name": "文具文创集合书店",
+    "aliases": [
+      "文具文创集合书",
+      "文具文创集合书店"
+    ],
+    "keywords": [
+      "文具文创集合书店",
+      "图书音像零售",
+      "文具文创集合书"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 188,
+    "level1_name": "零售行业",
+    "level2_name": "图书音像零售",
+    "level3_name": "",
+    "category_name": "网红打卡书店",
+    "aliases": [
+      "网红打卡书",
+      "网红打卡书店"
+    ],
+    "keywords": [
+      "网红打卡书店",
+      "图书音像零售",
+      "网红打卡书"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 189,
+    "level1_name": "零售行业",
+    "level2_name": "户外文体零售",
+    "level3_name": "",
+    "category_name": "户外用品店",
+    "aliases": [
+      "户外用品",
+      "户外用品店"
+    ],
+    "keywords": [
+      "户外用品店",
+      "户外文体零售",
+      "户外用品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 190,
+    "level1_name": "零售行业",
+    "level2_name": "户外文体零售",
+    "level3_name": "",
+    "category_name": "运动器材店",
+    "aliases": [
+      "运动器材",
+      "运动器材店"
+    ],
+    "keywords": [
+      "运动器材店",
+      "户外文体零售",
+      "运动器材"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 191,
+    "level1_name": "零售行业",
+    "level2_name": "户外文体零售",
+    "level3_name": "",
+    "category_name": "骑行装备店",
+    "aliases": [
+      "骑行装备",
+      "骑行装备店"
+    ],
+    "keywords": [
+      "骑行装备店",
+      "户外文体零售",
+      "骑行装备"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 192,
+    "level1_name": "零售行业",
+    "level2_name": "户外文体零售",
+    "level3_name": "",
+    "category_name": "露营装备店",
+    "aliases": [
+      "露营装备",
+      "露营装备店"
+    ],
+    "keywords": [
+      "露营装备店",
+      "户外文体零售",
+      "露营装备"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 193,
+    "level1_name": "零售行业",
+    "level2_name": "户外文体零售",
+    "level3_name": "",
+    "category_name": "渔具店",
+    "aliases": [
+      "渔具",
+      "渔具店"
+    ],
+    "keywords": [
+      "渔具店",
+      "户外文体零售",
+      "渔具"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 194,
+    "level1_name": "零售行业",
+    "level2_name": "户外文体零售",
+    "level3_name": "",
+    "category_name": "体育用品店",
+    "aliases": [
+      "体育用品",
+      "体育用品店"
+    ],
+    "keywords": [
+      "体育用品店",
+      "户外文体零售",
+      "体育用品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 195,
+    "level1_name": "零售行业",
+    "level2_name": "烟酒茶专营",
+    "level3_name": "",
+    "category_name": "烟酒专卖店",
+    "aliases": [
+      "烟酒",
+      "烟酒专卖店"
+    ],
+    "keywords": [
+      "烟酒专卖店",
+      "烟酒茶专营",
+      "烟酒"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 196,
+    "level1_name": "零售行业",
+    "level2_name": "烟酒茶专营",
+    "level3_name": "",
+    "category_name": "烟草零售店",
+    "aliases": [
+      "烟草零售",
+      "烟草零售店"
+    ],
+    "keywords": [
+      "烟草零售店",
+      "烟酒茶专营",
+      "烟草零售"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 197,
+    "level1_name": "零售行业",
+    "level2_name": "烟酒茶专营",
+    "level3_name": "",
+    "category_name": "白酒酒庄",
+    "aliases": [
+      "白酒酒庄"
+    ],
+    "keywords": [
+      "白酒酒庄",
+      "烟酒茶专营"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 198,
+    "level1_name": "零售行业",
+    "level2_name": "烟酒茶专营",
+    "level3_name": "",
+    "category_name": "红酒洋酒行",
+    "aliases": [
+      "红酒洋酒行"
+    ],
+    "keywords": [
+      "红酒洋酒行",
+      "烟酒茶专营"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 199,
+    "level1_name": "零售行业",
+    "level2_name": "烟酒茶专营",
+    "level3_name": "",
+    "category_name": "茶叶茶具店",
+    "aliases": [
+      "茶叶茶具",
+      "茶叶茶具店"
+    ],
+    "keywords": [
+      "茶叶茶具店",
+      "烟酒茶专营",
+      "茶叶茶具"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 200,
+    "level1_name": "零售行业",
+    "level2_name": "烟酒茶专营",
+    "level3_name": "",
+    "category_name": "雪茄专卖店",
+    "aliases": [
+      "雪茄",
+      "雪茄专卖店"
+    ],
+    "keywords": [
+      "雪茄专卖店",
+      "烟酒茶专营",
+      "雪茄"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 201,
+    "level1_name": "零售行业",
+    "level2_name": "烟酒茶专营",
+    "level3_name": "",
+    "category_name": "茶空间体验馆",
+    "aliases": [
+      "茶空间",
+      "茶空间体验馆"
+    ],
+    "keywords": [
+      "茶空间体验馆",
+      "烟酒茶专营",
+      "茶空间"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 202,
+    "level1_name": "零售行业",
+    "level2_name": "健康视光专营",
+    "level3_name": "",
+    "category_name": "眼镜店",
+    "aliases": [
+      "眼镜",
+      "眼镜店"
+    ],
+    "keywords": [
+      "眼镜店",
+      "健康视光专营",
+      "眼镜"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 203,
+    "level1_name": "零售行业",
+    "level2_name": "健康视光专营",
+    "level3_name": "",
+    "category_name": "配镜服务中心",
+    "aliases": [
+      "配镜",
+      "配镜服务中心"
+    ],
+    "keywords": [
+      "配镜服务中心",
+      "健康视光专营",
+      "配镜"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 204,
+    "level1_name": "零售行业",
+    "level2_name": "健康视光专营",
+    "level3_name": "",
+    "category_name": "隐形眼镜专卖店",
+    "aliases": [
+      "隐形眼镜",
+      "隐形眼镜专卖店"
+    ],
+    "keywords": [
+      "隐形眼镜专卖店",
+      "健康视光专营",
+      "隐形眼镜"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 205,
+    "level1_name": "零售行业",
+    "level2_name": "健康视光专营",
+    "level3_name": "",
+    "category_name": "视力养护门店",
+    "aliases": [
+      "视力养护",
+      "视力养护门店"
+    ],
+    "keywords": [
+      "视力养护门店",
+      "健康视光专营",
+      "视力养护"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 206,
+    "level1_name": "零售行业",
+    "level2_name": "健康视光专营",
+    "level3_name": "",
+    "category_name": "助听器专卖店",
+    "aliases": [
+      "助听器",
+      "助听器专卖店"
+    ],
+    "keywords": [
+      "助听器专卖店",
+      "健康视光专营",
+      "助听器"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 207,
+    "level1_name": "零售行业",
+    "level2_name": "其他专营专卖",
+    "level3_name": "",
+    "category_name": "成人用品店",
+    "aliases": [
+      "成人用品",
+      "成人用品店"
+    ],
+    "keywords": [
+      "成人用品店",
+      "其他专营专卖",
+      "成人用品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 208,
+    "level1_name": "零售行业",
+    "level2_name": "其他专营专卖",
+    "level3_name": "",
+    "category_name": "丧葬用品店",
+    "aliases": [
+      "丧葬用品",
+      "丧葬用品店"
+    ],
+    "keywords": [
+      "丧葬用品店",
+      "其他专营专卖",
+      "丧葬用品"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 209,
+    "level1_name": "零售行业",
+    "level2_name": "其他专营专卖",
+    "level3_name": "",
+    "category_name": "农资农具店",
+    "aliases": [
+      "农资农具",
+      "农资农具店"
+    ],
+    "keywords": [
+      "农资农具店",
+      "其他专营专卖",
+      "农资农具"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 210,
+    "level1_name": "零售行业",
+    "level2_name": "其他专营专卖",
+    "level3_name": "",
+    "category_name": "乐器专卖店",
+    "aliases": [
+      "乐器",
+      "乐器专卖店"
+    ],
+    "keywords": [
+      "乐器专卖店",
+      "其他专营专卖",
+      "乐器"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 211,
+    "level1_name": "零售行业",
+    "level2_name": "其他专营专卖",
+    "level3_name": "",
+    "category_name": "字画装裱店",
+    "aliases": [
+      "字画装裱",
+      "字画装裱店"
+    ],
+    "keywords": [
+      "字画装裱店",
+      "其他专营专卖",
+      "字画装裱"
+    ],
+    "scene_words": [
+      "到店购买",
+      "零售交易",
+      "商品陈列"
+    ]
+  },
+  {
+    "category_id": 212,
+    "level1_name": "服务行业",
+    "level2_name": "美业形象服务",
+    "level3_name": "",
+    "category_name": "美容salon",
+    "aliases": [
+      "美容salon"
+    ],
+    "keywords": [
+      "美容salon",
+      "美业形象服务",
+      "护理",
+      "皮肤",
+      "项目",
+      "到店"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 213,
+    "level1_name": "服务行业",
+    "level2_name": "美业形象服务",
+    "level3_name": "",
+    "category_name": "生活皮肤管理中心",
+    "aliases": [
+      "生活皮肤管理",
+      "生活皮肤管理中心"
+    ],
+    "keywords": [
+      "生活皮肤管理中心",
+      "美业形象服务",
+      "生活皮肤管理"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 214,
+    "level1_name": "服务行业",
+    "level2_name": "美业形象服务",
+    "level3_name": "",
+    "category_name": "理发店",
+    "aliases": [
+      "理发",
+      "理发店"
+    ],
+    "keywords": [
+      "理发店",
+      "美业形象服务",
+      "理发",
+      "剪发",
+      "造型",
+      "洗护",
+      "烫染"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 215,
+    "level1_name": "服务行业",
+    "level2_name": "美业形象服务",
+    "level3_name": "",
+    "category_name": "染发烫发店",
+    "aliases": [
+      "染发烫发",
+      "染发烫发店"
+    ],
+    "keywords": [
+      "染发烫发店",
+      "美业形象服务",
+      "染发烫发"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 216,
+    "level1_name": "服务行业",
+    "level2_name": "美业形象服务",
+    "level3_name": "",
+    "category_name": "养发馆",
+    "aliases": [
+      "养发",
+      "养发馆"
+    ],
+    "keywords": [
+      "养发馆",
+      "美业形象服务",
+      "养发"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 217,
+    "level1_name": "服务行业",
+    "level2_name": "美业形象服务",
+    "level3_name": "",
+    "category_name": "美甲美睫店",
+    "aliases": [
+      "美甲美睫",
+      "美甲美睫店"
+    ],
+    "keywords": [
+      "美甲美睫店",
+      "美业形象服务",
+      "美甲美睫",
+      "甲片",
+      "指甲",
+      "款式",
+      "护理"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 218,
+    "level1_name": "服务行业",
+    "level2_name": "美业形象服务",
+    "level3_name": "",
+    "category_name": "纹绣店",
+    "aliases": [
+      "纹绣",
+      "纹绣店"
+    ],
+    "keywords": [
+      "纹绣店",
+      "美业形象服务",
+      "纹绣"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 219,
+    "level1_name": "服务行业",
+    "level2_name": "美业形象服务",
+    "level3_name": "",
+    "category_name": "美体塑形馆",
+    "aliases": [
+      "美体塑形",
+      "美体塑形馆"
+    ],
+    "keywords": [
+      "美体塑形馆",
+      "美业形象服务",
+      "美体塑形"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 220,
+    "level1_name": "服务行业",
+    "level2_name": "美业形象服务",
+    "level3_name": "",
+    "category_name": "化妆造型店",
+    "aliases": [
+      "化妆造型",
+      "化妆造型店"
+    ],
+    "keywords": [
+      "化妆造型店",
+      "美业形象服务",
+      "化妆造型"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 221,
+    "level1_name": "服务行业",
+    "level2_name": "美业形象服务",
+    "level3_name": "",
+    "category_name": "采耳馆",
+    "aliases": [
+      "采耳",
+      "采耳馆"
+    ],
+    "keywords": [
+      "采耳馆",
+      "美业形象服务",
+      "采耳"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 222,
+    "level1_name": "服务行业",
+    "level2_name": "宠物生活服务",
+    "level3_name": "",
+    "category_name": "宠物医院",
+    "aliases": [
+      "宠物医院"
+    ],
+    "keywords": [
+      "宠物医院",
+      "宠物生活服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 223,
+    "level1_name": "服务行业",
+    "level2_name": "宠物生活服务",
+    "level3_name": "",
+    "category_name": "宠物美容店",
+    "aliases": [
+      "宠物美容",
+      "宠物美容店"
+    ],
+    "keywords": [
+      "宠物美容店",
+      "宠物生活服务",
+      "宠物美容",
+      "护理",
+      "皮肤",
+      "项目",
+      "到店"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 224,
+    "level1_name": "服务行业",
+    "level2_name": "宠物生活服务",
+    "level3_name": "",
+    "category_name": "宠物SPA馆",
+    "aliases": [
+      "宠物SPA",
+      "宠物SPA馆"
+    ],
+    "keywords": [
+      "宠物SPA馆",
+      "宠物生活服务",
+      "宠物SPA"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 225,
+    "level1_name": "服务行业",
+    "level2_name": "宠物生活服务",
+    "level3_name": "",
+    "category_name": "宠物寄养店",
+    "aliases": [
+      "宠物寄养",
+      "宠物寄养店"
+    ],
+    "keywords": [
+      "宠物寄养店",
+      "宠物生活服务",
+      "宠物寄养"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 226,
+    "level1_name": "服务行业",
+    "level2_name": "宠物生活服务",
+    "level3_name": "",
+    "category_name": "宠物摄影工作室",
+    "aliases": [
+      "宠物摄影工作室"
+    ],
+    "keywords": [
+      "宠物摄影工作室",
+      "宠物生活服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 227,
+    "level1_name": "服务行业",
+    "level2_name": "宠物生活服务",
+    "level3_name": "",
+    "category_name": "宠物行为训练馆",
+    "aliases": [
+      "宠物行为训练",
+      "宠物行为训练馆"
+    ],
+    "keywords": [
+      "宠物行为训练馆",
+      "宠物生活服务",
+      "宠物行为训练"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 228,
+    "level1_name": "服务行业",
+    "level2_name": "宠物生活服务",
+    "level3_name": "",
+    "category_name": "宠物殡葬服务",
+    "aliases": [
+      "宠物殡葬服务"
+    ],
+    "keywords": [
+      "宠物殡葬服务",
+      "宠物生活服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 229,
+    "level1_name": "服务行业",
+    "level2_name": "居家便民服务",
+    "level3_name": "",
+    "category_name": "干洗店/洗衣店",
+    "aliases": [
+      "干洗店/洗衣",
+      "干洗",
+      "干洗店",
+      "洗衣",
+      "洗衣店"
+    ],
+    "keywords": [
+      "干洗店",
+      "洗衣店",
+      "居家便民服务",
+      "干洗店/洗衣",
+      "干洗",
+      "洗衣"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 230,
+    "level1_name": "服务行业",
+    "level2_name": "居家便民服务",
+    "level3_name": "",
+    "category_name": "家政服务公司",
+    "aliases": [
+      "家政服务",
+      "家政服务公司"
+    ],
+    "keywords": [
+      "家政服务公司",
+      "居家便民服务",
+      "家政服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 231,
+    "level1_name": "服务行业",
+    "level2_name": "居家便民服务",
+    "level3_name": "",
+    "category_name": "家电维修店",
+    "aliases": [
+      "家电维修",
+      "家电维修店"
+    ],
+    "keywords": [
+      "家电维修店",
+      "居家便民服务",
+      "家电维修",
+      "检修",
+      "故障",
+      "维保",
+      "配件"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 232,
+    "level1_name": "服务行业",
+    "level2_name": "居家便民服务",
+    "level3_name": "",
+    "category_name": "手机维修店",
+    "aliases": [
+      "手机维修",
+      "手机维修店"
+    ],
+    "keywords": [
+      "手机维修店",
+      "居家便民服务",
+      "手机维修",
+      "检修",
+      "故障",
+      "维保",
+      "配件"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 233,
+    "level1_name": "服务行业",
+    "level2_name": "居家便民服务",
+    "level3_name": "",
+    "category_name": "开锁换锁店",
+    "aliases": [
+      "开锁换锁",
+      "开锁换锁店"
+    ],
+    "keywords": [
+      "开锁换锁店",
+      "居家便民服务",
+      "开锁换锁"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 234,
+    "level1_name": "服务行业",
+    "level2_name": "居家便民服务",
+    "level3_name": "",
+    "category_name": "管道疏通服务",
+    "aliases": [
+      "管道疏通服务"
+    ],
+    "keywords": [
+      "管道疏通服务",
+      "居家便民服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 235,
+    "level1_name": "服务行业",
+    "level2_name": "居家便民服务",
+    "level3_name": "",
+    "category_name": "快递代收点",
+    "aliases": [
+      "快递代收点"
+    ],
+    "keywords": [
+      "快递代收点",
+      "居家便民服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 236,
+    "level1_name": "服务行业",
+    "level2_name": "居家便民服务",
+    "level3_name": "",
+    "category_name": "搬家服务门店",
+    "aliases": [
+      "搬家服务",
+      "搬家服务门店"
+    ],
+    "keywords": [
+      "搬家服务门店",
+      "居家便民服务",
+      "搬家服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 237,
+    "level1_name": "服务行业",
+    "level2_name": "居家便民服务",
+    "level3_name": "",
+    "category_name": "缝纫改衣店",
+    "aliases": [
+      "缝纫改衣",
+      "缝纫改衣店"
+    ],
+    "keywords": [
+      "缝纫改衣店",
+      "居家便民服务",
+      "缝纫改衣"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 238,
+    "level1_name": "服务行业",
+    "level2_name": "居家便民服务",
+    "level3_name": "",
+    "category_name": "废旧物资回收服务站",
+    "aliases": [
+      "废旧物资回收",
+      "废旧物资回收服务站"
+    ],
+    "keywords": [
+      "废旧物资回收服务站",
+      "居家便民服务",
+      "废旧物资回收"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 239,
+    "level1_name": "服务行业",
+    "level2_name": "鲜花婚庆服务",
+    "level3_name": "",
+    "category_name": "鲜花店",
+    "aliases": [
+      "鲜花",
+      "鲜花店"
+    ],
+    "keywords": [
+      "鲜花店",
+      "鲜花婚庆服务",
+      "鲜花"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 240,
+    "level1_name": "服务行业",
+    "level2_name": "鲜花婚庆服务",
+    "level3_name": "",
+    "category_name": "花艺生活馆",
+    "aliases": [
+      "花艺生活",
+      "花艺生活馆"
+    ],
+    "keywords": [
+      "花艺生活馆",
+      "鲜花婚庆服务",
+      "花艺生活"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 241,
+    "level1_name": "服务行业",
+    "level2_name": "鲜花婚庆服务",
+    "level3_name": "",
+    "category_name": "婚庆服务公司",
+    "aliases": [
+      "婚庆服务",
+      "婚庆服务公司"
+    ],
+    "keywords": [
+      "婚庆服务公司",
+      "鲜花婚庆服务",
+      "婚庆服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 242,
+    "level1_name": "服务行业",
+    "level2_name": "鲜花婚庆服务",
+    "level3_name": "",
+    "category_name": "婚纱摄影工作室",
+    "aliases": [
+      "婚纱摄影工作室"
+    ],
+    "keywords": [
+      "婚纱摄影工作室",
+      "鲜花婚庆服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 243,
+    "level1_name": "服务行业",
+    "level2_name": "鲜花婚庆服务",
+    "level3_name": "",
+    "category_name": "婚纱租赁店",
+    "aliases": [
+      "婚纱租赁",
+      "婚纱租赁店"
+    ],
+    "keywords": [
+      "婚纱租赁店",
+      "鲜花婚庆服务",
+      "婚纱租赁"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 244,
+    "level1_name": "服务行业",
+    "level2_name": "鲜花婚庆服务",
+    "level3_name": "",
+    "category_name": "婚礼策划门店",
+    "aliases": [
+      "婚礼策划",
+      "婚礼策划门店"
+    ],
+    "keywords": [
+      "婚礼策划门店",
+      "鲜花婚庆服务",
+      "婚礼策划"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 245,
+    "level1_name": "服务行业",
+    "level2_name": "鲜花婚庆服务",
+    "level3_name": "",
+    "category_name": "婚介服务机构",
+    "aliases": [
+      "婚介",
+      "婚介服务机构"
+    ],
+    "keywords": [
+      "婚介服务机构",
+      "鲜花婚庆服务",
+      "婚介"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 246,
+    "level1_name": "服务行业",
+    "level2_name": "鲜花婚庆服务",
+    "level3_name": "",
+    "category_name": "喜品定制门店",
+    "aliases": [
+      "喜品定制",
+      "喜品定制门店"
+    ],
+    "keywords": [
+      "喜品定制门店",
+      "鲜花婚庆服务",
+      "喜品定制"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 247,
+    "level1_name": "服务行业",
+    "level2_name": "影像图文服务",
+    "level3_name": "",
+    "category_name": "摄影工作室",
+    "aliases": [
+      "摄影工作室"
+    ],
+    "keywords": [
+      "摄影工作室",
+      "影像图文服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 248,
+    "level1_name": "服务行业",
+    "level2_name": "影像图文服务",
+    "level3_name": "",
+    "category_name": "写真馆",
+    "aliases": [
+      "写真",
+      "写真馆"
+    ],
+    "keywords": [
+      "写真馆",
+      "影像图文服务",
+      "写真"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 249,
+    "level1_name": "服务行业",
+    "level2_name": "影像图文服务",
+    "level3_name": "",
+    "category_name": "儿童摄影店",
+    "aliases": [
+      "儿童摄影",
+      "儿童摄影店"
+    ],
+    "keywords": [
+      "儿童摄影店",
+      "影像图文服务",
+      "儿童摄影"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 250,
+    "level1_name": "服务行业",
+    "level2_name": "影像图文服务",
+    "level3_name": "",
+    "category_name": "图文快印店",
+    "aliases": [
+      "图文快印",
+      "图文快印店"
+    ],
+    "keywords": [
+      "图文快印店",
+      "影像图文服务",
+      "图文快印"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 251,
+    "level1_name": "服务行业",
+    "level2_name": "影像图文服务",
+    "level3_name": "",
+    "category_name": "广告制作门店",
+    "aliases": [
+      "广告制作",
+      "广告制作门店"
+    ],
+    "keywords": [
+      "广告制作门店",
+      "影像图文服务",
+      "广告制作"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 252,
+    "level1_name": "服务行业",
+    "level2_name": "影像图文服务",
+    "level3_name": "",
+    "category_name": "标书装订店",
+    "aliases": [
+      "标书装订",
+      "标书装订店"
+    ],
+    "keywords": [
+      "标书装订店",
+      "影像图文服务",
+      "标书装订"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 253,
+    "level1_name": "服务行业",
+    "level2_name": "影像图文服务",
+    "level3_name": "",
+    "category_name": "证件照拍摄门店",
+    "aliases": [
+      "证件照拍摄",
+      "证件照拍摄门店"
+    ],
+    "keywords": [
+      "证件照拍摄门店",
+      "影像图文服务",
+      "证件照拍摄"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 254,
+    "level1_name": "服务行业",
+    "level2_name": "影像图文服务",
+    "level3_name": "",
+    "category_name": "牌匾制作门店",
+    "aliases": [
+      "牌匾制作",
+      "牌匾制作门店"
+    ],
+    "keywords": [
+      "牌匾制作门店",
+      "影像图文服务",
+      "牌匾制作"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 255,
+    "level1_name": "服务行业",
+    "level2_name": "其他生活服务",
+    "level3_name": "",
+    "category_name": "殡葬服务店",
+    "aliases": [
+      "殡葬服务",
+      "殡葬服务店"
+    ],
+    "keywords": [
+      "殡葬服务店",
+      "其他生活服务",
+      "殡葬服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 256,
+    "level1_name": "服务行业",
+    "level2_name": "其他生活服务",
+    "level3_name": "",
+    "category_name": "礼仪公司",
+    "aliases": [
+      "礼仪",
+      "礼仪公司"
+    ],
+    "keywords": [
+      "礼仪公司",
+      "其他生活服务",
+      "礼仪"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 257,
+    "level1_name": "服务行业",
+    "level2_name": "其他生活服务",
+    "level3_name": "",
+    "category_name": "家电清洗服务店",
+    "aliases": [
+      "家电清洗服务",
+      "家电清洗服务店"
+    ],
+    "keywords": [
+      "家电清洗服务店",
+      "其他生活服务",
+      "家电清洗服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 258,
+    "level1_name": "服务行业",
+    "level2_name": "其他生活服务",
+    "level3_name": "",
+    "category_name": "甲醛治理服务店",
+    "aliases": [
+      "甲醛治理服务",
+      "甲醛治理服务店"
+    ],
+    "keywords": [
+      "甲醛治理服务店",
+      "其他生活服务",
+      "甲醛治理服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 259,
+    "level1_name": "服务行业",
+    "level2_name": "金融财税服务",
+    "level3_name": "",
+    "category_name": "银行网点",
+    "aliases": [
+      "银行网点"
+    ],
+    "keywords": [
+      "银行网点",
+      "金融财税服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 260,
+    "level1_name": "服务行业",
+    "level2_name": "金融财税服务",
+    "level3_name": "",
+    "category_name": "保险公司",
+    "aliases": [
+      "保险",
+      "保险公司"
+    ],
+    "keywords": [
+      "保险公司",
+      "金融财税服务",
+      "保险"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 261,
+    "level1_name": "服务行业",
+    "level2_name": "金融财税服务",
+    "level3_name": "",
+    "category_name": "证券公司",
+    "aliases": [
+      "证券",
+      "证券公司"
+    ],
+    "keywords": [
+      "证券公司",
+      "金融财税服务",
+      "证券"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 262,
+    "level1_name": "服务行业",
+    "level2_name": "金融财税服务",
+    "level3_name": "",
+    "category_name": "理财公司",
+    "aliases": [
+      "理财",
+      "理财公司"
+    ],
+    "keywords": [
+      "理财公司",
+      "金融财税服务",
+      "理财"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 263,
+    "level1_name": "服务行业",
+    "level2_name": "金融财税服务",
+    "level3_name": "",
+    "category_name": "贷款服务机构",
+    "aliases": [
+      "贷款",
+      "贷款服务机构"
+    ],
+    "keywords": [
+      "贷款服务机构",
+      "金融财税服务",
+      "贷款"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 264,
+    "level1_name": "服务行业",
+    "level2_name": "金融财税服务",
+    "level3_name": "",
+    "category_name": "会计事务所",
+    "aliases": [
+      "会计",
+      "会计事务所"
+    ],
+    "keywords": [
+      "会计事务所",
+      "金融财税服务",
+      "会计"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 265,
+    "level1_name": "服务行业",
+    "level2_name": "金融财税服务",
+    "level3_name": "",
+    "category_name": "税务师事务所",
+    "aliases": [
+      "税务师",
+      "税务师事务所"
+    ],
+    "keywords": [
+      "税务师事务所",
+      "金融财税服务",
+      "税务师"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 266,
+    "level1_name": "服务行业",
+    "level2_name": "金融财税服务",
+    "level3_name": "",
+    "category_name": "财务代账公司",
+    "aliases": [
+      "财务代账",
+      "财务代账公司"
+    ],
+    "keywords": [
+      "财务代账公司",
+      "金融财税服务",
+      "财务代账"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 267,
+    "level1_name": "服务行业",
+    "level2_name": "法律服务",
+    "level3_name": "",
+    "category_name": "律师事务所",
+    "aliases": [
+      "律师",
+      "律师事务所"
+    ],
+    "keywords": [
+      "律师事务所",
+      "法律服务",
+      "律师"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 268,
+    "level1_name": "服务行业",
+    "level2_name": "法律服务",
+    "level3_name": "",
+    "category_name": "法律咨询服务机构",
+    "aliases": [
+      "法律咨询",
+      "法律咨询服务机构"
+    ],
+    "keywords": [
+      "法律咨询服务机构",
+      "法律服务",
+      "法律咨询"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 269,
+    "level1_name": "服务行业",
+    "level2_name": "法律服务",
+    "level3_name": "",
+    "category_name": "知识产权代理公司",
+    "aliases": [
+      "知识产权代理",
+      "知识产权代理公司"
+    ],
+    "keywords": [
+      "知识产权代理公司",
+      "法律服务",
+      "知识产权代理"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 270,
+    "level1_name": "服务行业",
+    "level2_name": "法律服务",
+    "level3_name": "",
+    "category_name": "公证处服务点",
+    "aliases": [
+      "公证处服务点"
+    ],
+    "keywords": [
+      "公证处服务点",
+      "法律服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 271,
+    "level1_name": "服务行业",
+    "level2_name": "咨询管理服务",
+    "level3_name": "",
+    "category_name": "企业管理咨询公司",
+    "aliases": [
+      "企业管理咨询",
+      "企业管理咨询公司"
+    ],
+    "keywords": [
+      "企业管理咨询公司",
+      "咨询管理服务",
+      "企业管理咨询"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 272,
+    "level1_name": "服务行业",
+    "level2_name": "咨询管理服务",
+    "level3_name": "",
+    "category_name": "人力资源公司/猎头机构",
+    "aliases": [
+      "人力资源公司/猎头",
+      "人力资源",
+      "人力资源公司",
+      "猎头",
+      "猎头机构"
+    ],
+    "keywords": [
+      "人力资源公司",
+      "猎头机构",
+      "咨询管理服务",
+      "人力资源公司/猎头",
+      "人力资源",
+      "猎头"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 273,
+    "level1_name": "服务行业",
+    "level2_name": "咨询管理服务",
+    "level3_name": "",
+    "category_name": "品牌策划公司",
+    "aliases": [
+      "品牌策划",
+      "品牌策划公司"
+    ],
+    "keywords": [
+      "品牌策划公司",
+      "咨询管理服务",
+      "品牌策划"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 274,
+    "level1_name": "服务行业",
+    "level2_name": "咨询管理服务",
+    "level3_name": "",
+    "category_name": "商业设计公司",
+    "aliases": [
+      "商业设计",
+      "商业设计公司"
+    ],
+    "keywords": [
+      "商业设计公司",
+      "咨询管理服务",
+      "商业设计"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 275,
+    "level1_name": "服务行业",
+    "level2_name": "咨询管理服务",
+    "level3_name": "",
+    "category_name": "加盟招商服务机构",
+    "aliases": [
+      "加盟招商",
+      "加盟招商服务机构"
+    ],
+    "keywords": [
+      "加盟招商服务机构",
+      "咨询管理服务",
+      "加盟招商"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 276,
+    "level1_name": "服务行业",
+    "level2_name": "教育培训服务",
+    "level3_name": "",
+    "category_name": "学前教育机构",
+    "aliases": [
+      "学前教育",
+      "学前教育机构"
+    ],
+    "keywords": [
+      "学前教育机构",
+      "教育培训服务",
+      "学前教育"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 277,
+    "level1_name": "服务行业",
+    "level2_name": "教育培训服务",
+    "level3_name": "",
+    "category_name": "中小学课外培训机构",
+    "aliases": [
+      "中小学课外培训",
+      "中小学课外培训机构"
+    ],
+    "keywords": [
+      "中小学课外培训机构",
+      "教育培训服务",
+      "中小学课外培训"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 278,
+    "level1_name": "服务行业",
+    "level2_name": "教育培训服务",
+    "level3_name": "",
+    "category_name": "职业技能培训学校",
+    "aliases": [
+      "职业技能培训学校"
+    ],
+    "keywords": [
+      "职业技能培训学校",
+      "教育培训服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 279,
+    "level1_name": "服务行业",
+    "level2_name": "教育培训服务",
+    "level3_name": "",
+    "category_name": "艺术培训机构",
+    "aliases": [
+      "艺术培训",
+      "艺术培训机构"
+    ],
+    "keywords": [
+      "艺术培训机构",
+      "教育培训服务",
+      "艺术培训"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 280,
+    "level1_name": "服务行业",
+    "level2_name": "教育培训服务",
+    "level3_name": "",
+    "category_name": "语言培训机构",
+    "aliases": [
+      "语言培训",
+      "语言培训机构"
+    ],
+    "keywords": [
+      "语言培训机构",
+      "教育培训服务",
+      "语言培训"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 281,
+    "level1_name": "服务行业",
+    "level2_name": "教育培训服务",
+    "level3_name": "",
+    "category_name": "考研公考辅导机构",
+    "aliases": [
+      "考研公考辅导",
+      "考研公考辅导机构"
+    ],
+    "keywords": [
+      "考研公考辅导机构",
+      "教育培训服务",
+      "考研公考辅导"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 282,
+    "level1_name": "服务行业",
+    "level2_name": "教育培训服务",
+    "level3_name": "",
+    "category_name": "兴趣爱好培训机构",
+    "aliases": [
+      "兴趣爱好培训",
+      "兴趣爱好培训机构"
+    ],
+    "keywords": [
+      "兴趣爱好培训机构",
+      "教育培训服务",
+      "兴趣爱好培训"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 283,
+    "level1_name": "服务行业",
+    "level2_name": "健康医疗服务",
+    "level3_name": "",
+    "category_name": "社区卫生服务中心/诊所",
+    "aliases": [
+      "社区卫生服务中心/",
+      "社区卫生",
+      "社区卫生服务中心",
+      "诊所"
+    ],
+    "keywords": [
+      "社区卫生服务中心",
+      "诊所",
+      "健康医疗服务",
+      "社区卫生服务中心/",
+      "社区卫生",
+      "门诊",
+      "医生",
+      "问诊",
+      "治疗"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 284,
+    "level1_name": "服务行业",
+    "level2_name": "健康医疗服务",
+    "level3_name": "",
+    "category_name": "药店/大药房",
+    "aliases": [
+      "药店/大",
+      "药店",
+      "大药房"
+    ],
+    "keywords": [
+      "药店",
+      "大药房",
+      "健康医疗服务",
+      "药店/大",
+      "处方药",
+      "非处方",
+      "药品",
+      "健康"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 285,
+    "level1_name": "服务行业",
+    "level2_name": "健康医疗服务",
+    "level3_name": "",
+    "category_name": "心理咨询室",
+    "aliases": [
+      "心理咨询室"
+    ],
+    "keywords": [
+      "心理咨询室",
+      "健康医疗服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 286,
+    "level1_name": "服务行业",
+    "level2_name": "健康医疗服务",
+    "level3_name": "",
+    "category_name": "体检中心",
+    "aliases": [
+      "体检",
+      "体检中心"
+    ],
+    "keywords": [
+      "体检中心",
+      "健康医疗服务",
+      "体检"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 287,
+    "level1_name": "服务行业",
+    "level2_name": "健康医疗服务",
+    "level3_name": "",
+    "category_name": "康复理疗中心",
+    "aliases": [
+      "康复理疗",
+      "康复理疗中心"
+    ],
+    "keywords": [
+      "康复理疗中心",
+      "健康医疗服务",
+      "康复理疗"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 288,
+    "level1_name": "服务行业",
+    "level2_name": "健康医疗服务",
+    "level3_name": "",
+    "category_name": "月子中心",
+    "aliases": [
+      "月子",
+      "月子中心"
+    ],
+    "keywords": [
+      "月子中心",
+      "健康医疗服务",
+      "月子"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 289,
+    "level1_name": "服务行业",
+    "level2_name": "健康医疗服务",
+    "level3_name": "",
+    "category_name": "医疗医美整形机构",
+    "aliases": [
+      "医疗医美整形",
+      "医疗医美整形机构"
+    ],
+    "keywords": [
+      "医疗医美整形机构",
+      "健康医疗服务",
+      "医疗医美整形"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 290,
+    "level1_name": "服务行业",
+    "level2_name": "健康医疗服务",
+    "level3_name": "",
+    "category_name": "齿科/口腔诊所",
+    "aliases": [
+      "齿科/口腔",
+      "齿科",
+      "口腔",
+      "口腔诊所"
+    ],
+    "keywords": [
+      "齿科",
+      "口腔诊所",
+      "健康医疗服务",
+      "齿科/口腔",
+      "口腔",
+      "牙科",
+      "洁牙",
+      "正畸",
+      "牙齿",
+      "门诊",
+      "医生",
+      "问诊",
+      "治疗"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 291,
+    "level1_name": "服务行业",
+    "level2_name": "健康医疗服务",
+    "level3_name": "",
+    "category_name": "视力矫正机构",
+    "aliases": [
+      "视力矫正",
+      "视力矫正机构"
+    ],
+    "keywords": [
+      "视力矫正机构",
+      "健康医疗服务",
+      "视力矫正"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 292,
+    "level1_name": "服务行业",
+    "level2_name": "商务配套服务",
+    "level3_name": "",
+    "category_name": "翻译公司",
+    "aliases": [
+      "翻译",
+      "翻译公司"
+    ],
+    "keywords": [
+      "翻译公司",
+      "商务配套服务",
+      "翻译"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 293,
+    "level1_name": "服务行业",
+    "level2_name": "商务配套服务",
+    "level3_name": "",
+    "category_name": "会展服务公司",
+    "aliases": [
+      "会展服务",
+      "会展服务公司"
+    ],
+    "keywords": [
+      "会展服务公司",
+      "商务配套服务",
+      "会展服务"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 294,
+    "level1_name": "服务行业",
+    "level2_name": "商务配套服务",
+    "level3_name": "",
+    "category_name": "活动策划公司",
+    "aliases": [
+      "活动策划",
+      "活动策划公司"
+    ],
+    "keywords": [
+      "活动策划公司",
+      "商务配套服务",
+      "活动策划"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 295,
+    "level1_name": "服务行业",
+    "level2_name": "商务配套服务",
+    "level3_name": "",
+    "category_name": "票务代理机构",
+    "aliases": [
+      "票务代理",
+      "票务代理机构"
+    ],
+    "keywords": [
+      "票务代理机构",
+      "商务配套服务",
+      "票务代理"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 296,
+    "level1_name": "服务行业",
+    "level2_name": "商务配套服务",
+    "level3_name": "",
+    "category_name": "企业孵化服务机构",
+    "aliases": [
+      "企业孵化",
+      "企业孵化服务机构"
+    ],
+    "keywords": [
+      "企业孵化服务机构",
+      "商务配套服务",
+      "企业孵化"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 297,
+    "level1_name": "服务行业",
+    "level2_name": "商务配套服务",
+    "level3_name": "",
+    "category_name": "劳务派遣公司",
+    "aliases": [
+      "劳务派遣",
+      "劳务派遣公司"
+    ],
+    "keywords": [
+      "劳务派遣公司",
+      "商务配套服务",
+      "劳务派遣"
+    ],
+    "scene_words": [
+      "到店咨询",
+      "预约服务",
+      "线下交付"
+    ]
+  },
+  {
+    "category_id": 298,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "酒水音乐娱乐",
+    "level3_name": "",
+    "category_name": "酒吧",
+    "aliases": [
+      "酒吧"
+    ],
+    "keywords": [
+      "酒吧",
+      "酒水音乐娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 299,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "酒水音乐娱乐",
+    "level3_name": "",
+    "category_name": "清吧",
+    "aliases": [
+      "清吧"
+    ],
+    "keywords": [
+      "清吧",
+      "酒水音乐娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 300,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "酒水音乐娱乐",
+    "level3_name": "",
+    "category_name": "Livehouse",
+    "aliases": [
+      "Livehouse"
+    ],
+    "keywords": [
+      "Livehouse",
+      "酒水音乐娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 301,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "酒水音乐娱乐",
+    "level3_name": "",
+    "category_name": "酒馆",
+    "aliases": [
+      "酒馆"
+    ],
+    "keywords": [
+      "酒馆",
+      "酒水音乐娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 302,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "酒水音乐娱乐",
+    "level3_name": "",
+    "category_name": "精酿啤酒屋",
+    "aliases": [
+      "精酿啤酒屋"
+    ],
+    "keywords": [
+      "精酿啤酒屋",
+      "酒水音乐娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 303,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "酒水音乐娱乐",
+    "level3_name": "",
+    "category_name": "威士忌吧",
+    "aliases": [
+      "威士忌吧"
+    ],
+    "keywords": [
+      "威士忌吧",
+      "酒水音乐娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 304,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "酒水音乐娱乐",
+    "level3_name": "",
+    "category_name": "鸡尾酒吧",
+    "aliases": [
+      "鸡尾酒吧"
+    ],
+    "keywords": [
+      "鸡尾酒吧",
+      "酒水音乐娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 305,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "酒水音乐娱乐",
+    "level3_name": "",
+    "category_name": "音乐餐吧",
+    "aliases": [
+      "音乐餐吧"
+    ],
+    "keywords": [
+      "音乐餐吧",
+      "酒水音乐娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 306,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "康养休闲娱乐",
+    "level3_name": "",
+    "category_name": "KTV",
+    "aliases": [
+      "KTV"
+    ],
+    "keywords": [
+      "KTV",
+      "康养休闲娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 307,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "康养休闲娱乐",
+    "level3_name": "",
+    "category_name": "夜店",
+    "aliases": [
+      "夜店"
+    ],
+    "keywords": [
+      "夜店",
+      "康养休闲娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 308,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "康养休闲娱乐",
+    "level3_name": "",
+    "category_name": "足疗店",
+    "aliases": [
+      "足疗",
+      "足疗店"
+    ],
+    "keywords": [
+      "足疗店",
+      "康养休闲娱乐",
+      "足疗"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 309,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "康养休闲娱乐",
+    "level3_name": "",
+    "category_name": "洗浴中心",
+    "aliases": [
+      "洗浴",
+      "洗浴中心"
+    ],
+    "keywords": [
+      "洗浴中心",
+      "康养休闲娱乐",
+      "洗浴"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 310,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "康养休闲娱乐",
+    "level3_name": "",
+    "category_name": "按摩店",
+    "aliases": [
+      "按摩",
+      "按摩店"
+    ],
+    "keywords": [
+      "按摩店",
+      "康养休闲娱乐",
+      "按摩"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 311,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "康养休闲娱乐",
+    "level3_name": "",
+    "category_name": "养生会所",
+    "aliases": [
+      "养生会所"
+    ],
+    "keywords": [
+      "养生会所",
+      "康养休闲娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 312,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "康养休闲娱乐",
+    "level3_name": "",
+    "category_name": "SPA馆",
+    "aliases": [
+      "SPA",
+      "SPA馆"
+    ],
+    "keywords": [
+      "SPA馆",
+      "康养休闲娱乐",
+      "SPA"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 313,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "康养休闲娱乐",
+    "level3_name": "",
+    "category_name": "汗蒸馆",
+    "aliases": [
+      "汗蒸",
+      "汗蒸馆"
+    ],
+    "keywords": [
+      "汗蒸馆",
+      "康养休闲娱乐",
+      "汗蒸"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 314,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "康养休闲娱乐",
+    "level3_name": "",
+    "category_name": "汤泉馆",
+    "aliases": [
+      "汤泉",
+      "汤泉馆"
+    ],
+    "keywords": [
+      "汤泉馆",
+      "康养休闲娱乐",
+      "汤泉"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 315,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "沉浸式剧情娱乐",
+    "level3_name": "",
+    "category_name": "剧本杀店",
+    "aliases": [
+      "剧本杀",
+      "剧本杀店"
+    ],
+    "keywords": [
+      "剧本杀店",
+      "沉浸式剧情娱乐",
+      "剧本杀"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 316,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "沉浸式剧情娱乐",
+    "level3_name": "",
+    "category_name": "密室逃脱店",
+    "aliases": [
+      "密室逃脱",
+      "密室逃脱店"
+    ],
+    "keywords": [
+      "密室逃脱店",
+      "沉浸式剧情娱乐",
+      "密室逃脱"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 317,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "沉浸式剧情娱乐",
+    "level3_name": "",
+    "category_name": "桌游吧",
+    "aliases": [
+      "桌游吧"
+    ],
+    "keywords": [
+      "桌游吧",
+      "沉浸式剧情娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 318,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "沉浸式剧情娱乐",
+    "level3_name": "",
+    "category_name": "卡牌体验馆",
+    "aliases": [
+      "卡牌",
+      "卡牌体验馆"
+    ],
+    "keywords": [
+      "卡牌体验馆",
+      "沉浸式剧情娱乐",
+      "卡牌"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 319,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "沉浸式剧情娱乐",
+    "level3_name": "",
+    "category_name": "实景推理馆",
+    "aliases": [
+      "实景推理",
+      "实景推理馆"
+    ],
+    "keywords": [
+      "实景推理馆",
+      "沉浸式剧情娱乐",
+      "实景推理"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 320,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "电玩竞技娱乐",
+    "level3_name": "",
+    "category_name": "网咖",
+    "aliases": [
+      "网咖"
+    ],
+    "keywords": [
+      "网咖",
+      "电玩竞技娱乐",
+      "上网",
+      "电竞",
+      "开黑",
+      "电脑"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 321,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "电玩竞技娱乐",
+    "level3_name": "",
+    "category_name": "电竞馆",
+    "aliases": [
+      "电竞",
+      "电竞馆"
+    ],
+    "keywords": [
+      "电竞馆",
+      "电玩竞技娱乐",
+      "电竞",
+      "比赛",
+      "开黑",
+      "游戏",
+      "对战"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 322,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "电玩竞技娱乐",
+    "level3_name": "",
+    "category_name": "电玩城",
+    "aliases": [
+      "电玩城"
+    ],
+    "keywords": [
+      "电玩城",
+      "电玩竞技娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 323,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "电玩竞技娱乐",
+    "level3_name": "",
+    "category_name": "游戏体验馆",
+    "aliases": [
+      "游戏",
+      "游戏体验馆"
+    ],
+    "keywords": [
+      "游戏体验馆",
+      "电玩竞技娱乐",
+      "游戏"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 324,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "电玩竞技娱乐",
+    "level3_name": "",
+    "category_name": "VR/AR体验馆",
+    "aliases": [
+      "VR/AR",
+      "VR",
+      "AR",
+      "AR体验馆"
+    ],
+    "keywords": [
+      "VR",
+      "AR体验馆",
+      "电玩竞技娱乐",
+      "VR/AR",
+      "AR"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 325,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "电玩竞技娱乐",
+    "level3_name": "",
+    "category_name": "主机游戏店",
+    "aliases": [
+      "主机游戏",
+      "主机游戏店"
+    ],
+    "keywords": [
+      "主机游戏店",
+      "电玩竞技娱乐",
+      "主机游戏"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 326,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "棋牌休闲娱乐",
+    "level3_name": "",
+    "category_name": "棋牌室",
+    "aliases": [
+      "棋牌室"
+    ],
+    "keywords": [
+      "棋牌室",
+      "棋牌休闲娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 327,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "棋牌休闲娱乐",
+    "level3_name": "",
+    "category_name": "麻将馆",
+    "aliases": [
+      "麻将",
+      "麻将馆"
+    ],
+    "keywords": [
+      "麻将馆",
+      "棋牌休闲娱乐",
+      "麻将"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 328,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "棋牌休闲娱乐",
+    "level3_name": "",
+    "category_name": "台球馆",
+    "aliases": [
+      "台球",
+      "台球馆"
+    ],
+    "keywords": [
+      "台球馆",
+      "棋牌休闲娱乐",
+      "台球"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 329,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "棋牌休闲娱乐",
+    "level3_name": "",
+    "category_name": "乒乓球馆",
+    "aliases": [
+      "乒乓球",
+      "乒乓球馆"
+    ],
+    "keywords": [
+      "乒乓球馆",
+      "棋牌休闲娱乐",
+      "乒乓球"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 330,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "运动健身场馆",
+    "level3_name": "",
+    "category_name": "健身房",
+    "aliases": [
+      "健身房"
+    ],
+    "keywords": [
+      "健身房",
+      "运动健身场馆",
+      "训练",
+      "器械",
+      "运动",
+      "私教"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 331,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "运动健身场馆",
+    "level3_name": "",
+    "category_name": "瑜伽馆",
+    "aliases": [
+      "瑜伽",
+      "瑜伽馆"
+    ],
+    "keywords": [
+      "瑜伽馆",
+      "运动健身场馆",
+      "瑜伽",
+      "训练",
+      "器械",
+      "运动",
+      "私教"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 332,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "运动健身场馆",
+    "level3_name": "",
+    "category_name": "普拉提馆",
+    "aliases": [
+      "普拉提",
+      "普拉提馆"
+    ],
+    "keywords": [
+      "普拉提馆",
+      "运动健身场馆",
+      "普拉提",
+      "训练",
+      "器械",
+      "运动",
+      "私教"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 333,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "运动健身场馆",
+    "level3_name": "",
+    "category_name": "舞蹈室",
+    "aliases": [
+      "舞蹈室"
+    ],
+    "keywords": [
+      "舞蹈室",
+      "运动健身场馆",
+      "训练",
+      "器械",
+      "运动",
+      "私教"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 334,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "运动健身场馆",
+    "level3_name": "",
+    "category_name": "游泳馆",
+    "aliases": [
+      "游泳",
+      "游泳馆"
+    ],
+    "keywords": [
+      "游泳馆",
+      "运动健身场馆",
+      "游泳",
+      "训练",
+      "器械",
+      "运动",
+      "私教"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 335,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "运动健身场馆",
+    "level3_name": "",
+    "category_name": "羽毛球馆",
+    "aliases": [
+      "羽毛球",
+      "羽毛球馆"
+    ],
+    "keywords": [
+      "羽毛球馆",
+      "运动健身场馆",
+      "羽毛球",
+      "训练",
+      "器械",
+      "运动",
+      "私教"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 336,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "运动健身场馆",
+    "level3_name": "",
+    "category_name": "网球馆",
+    "aliases": [
+      "网球",
+      "网球馆"
+    ],
+    "keywords": [
+      "网球馆",
+      "运动健身场馆",
+      "网球",
+      "训练",
+      "器械",
+      "运动",
+      "私教"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 337,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "运动健身场馆",
+    "level3_name": "",
+    "category_name": "攀岩馆",
+    "aliases": [
+      "攀岩",
+      "攀岩馆"
+    ],
+    "keywords": [
+      "攀岩馆",
+      "运动健身场馆",
+      "攀岩",
+      "训练",
+      "器械",
+      "运动",
+      "私教"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 338,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "运动健身场馆",
+    "level3_name": "",
+    "category_name": "滑雪场",
+    "aliases": [
+      "滑雪场"
+    ],
+    "keywords": [
+      "滑雪场",
+      "运动健身场馆",
+      "训练",
+      "器械",
+      "运动",
+      "私教"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 339,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "运动健身场馆",
+    "level3_name": "",
+    "category_name": "溜冰场",
+    "aliases": [
+      "溜冰场"
+    ],
+    "keywords": [
+      "溜冰场",
+      "运动健身场馆",
+      "训练",
+      "器械",
+      "运动",
+      "私教"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 340,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "运动健身场馆",
+    "level3_name": "",
+    "category_name": "射箭馆",
+    "aliases": [
+      "射箭",
+      "射箭馆"
+    ],
+    "keywords": [
+      "射箭馆",
+      "运动健身场馆",
+      "射箭",
+      "训练",
+      "器械",
+      "运动",
+      "私教"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 341,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "运动健身场馆",
+    "level3_name": "",
+    "category_name": "搏击馆",
+    "aliases": [
+      "搏击",
+      "搏击馆"
+    ],
+    "keywords": [
+      "搏击馆",
+      "运动健身场馆",
+      "搏击",
+      "训练",
+      "器械",
+      "运动",
+      "私教"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 342,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "文化休闲体验",
+    "level3_name": "",
+    "category_name": "手作DIY馆",
+    "aliases": [
+      "手作DIY",
+      "手作DIY馆"
+    ],
+    "keywords": [
+      "手作DIY馆",
+      "文化休闲体验",
+      "手作DIY"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 343,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "文化休闲体验",
+    "level3_name": "",
+    "category_name": "陶艺馆",
+    "aliases": [
+      "陶艺",
+      "陶艺馆"
+    ],
+    "keywords": [
+      "陶艺馆",
+      "文化休闲体验",
+      "陶艺"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 344,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "文化休闲体验",
+    "level3_name": "",
+    "category_name": "油画体验馆",
+    "aliases": [
+      "油画",
+      "油画体验馆"
+    ],
+    "keywords": [
+      "油画体验馆",
+      "文化休闲体验",
+      "油画"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 345,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "文化休闲体验",
+    "level3_name": "",
+    "category_name": "非遗体验馆",
+    "aliases": [
+      "非遗",
+      "非遗体验馆"
+    ],
+    "keywords": [
+      "非遗体验馆",
+      "文化休闲体验",
+      "非遗"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 346,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "文化休闲体验",
+    "level3_name": "",
+    "category_name": "香道馆",
+    "aliases": [
+      "香道",
+      "香道馆"
+    ],
+    "keywords": [
+      "香道馆",
+      "文化休闲体验",
+      "香道"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 347,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "文化休闲体验",
+    "level3_name": "",
+    "category_name": "茶道馆",
+    "aliases": [
+      "茶道",
+      "茶道馆"
+    ],
+    "keywords": [
+      "茶道馆",
+      "文化休闲体验",
+      "茶道"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 348,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "文化休闲体验",
+    "level3_name": "",
+    "category_name": "插花体验馆",
+    "aliases": [
+      "插花",
+      "插花体验馆"
+    ],
+    "keywords": [
+      "插花体验馆",
+      "文化休闲体验",
+      "插花"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 349,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "文化休闲体验",
+    "level3_name": "",
+    "category_name": "烘焙DIY馆",
+    "aliases": [
+      "烘焙DIY",
+      "烘焙DIY馆"
+    ],
+    "keywords": [
+      "烘焙DIY馆",
+      "文化休闲体验",
+      "烘焙DIY"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 350,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "亲子休闲娱乐",
+    "level3_name": "",
+    "category_name": "亲子乐园",
+    "aliases": [
+      "亲子乐园"
+    ],
+    "keywords": [
+      "亲子乐园",
+      "亲子休闲娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 351,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "亲子休闲娱乐",
+    "level3_name": "",
+    "category_name": "儿童游乐城",
+    "aliases": [
+      "儿童游乐城"
+    ],
+    "keywords": [
+      "儿童游乐城",
+      "亲子休闲娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 352,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "亲子休闲娱乐",
+    "level3_name": "",
+    "category_name": "儿童游泳馆",
+    "aliases": [
+      "儿童游泳",
+      "儿童游泳馆"
+    ],
+    "keywords": [
+      "儿童游泳馆",
+      "亲子休闲娱乐",
+      "儿童游泳"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 353,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "亲子休闲娱乐",
+    "level3_name": "",
+    "category_name": "亲子DIY馆",
+    "aliases": [
+      "亲子DIY",
+      "亲子DIY馆"
+    ],
+    "keywords": [
+      "亲子DIY馆",
+      "亲子休闲娱乐",
+      "亲子DIY"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 354,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "亲子休闲娱乐",
+    "level3_name": "",
+    "category_name": "室内动物园",
+    "aliases": [
+      "室内动物园"
+    ],
+    "keywords": [
+      "室内动物园",
+      "亲子休闲娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 355,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "亲子休闲娱乐",
+    "level3_name": "",
+    "category_name": "萌宠体验馆",
+    "aliases": [
+      "萌宠",
+      "萌宠体验馆"
+    ],
+    "keywords": [
+      "萌宠体验馆",
+      "亲子休闲娱乐",
+      "萌宠"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 356,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "亲子休闲娱乐",
+    "level3_name": "",
+    "category_name": "儿童成长中心",
+    "aliases": [
+      "儿童成长",
+      "儿童成长中心"
+    ],
+    "keywords": [
+      "儿童成长中心",
+      "亲子休闲娱乐",
+      "儿童成长"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 357,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "视听演艺娱乐",
+    "level3_name": "",
+    "category_name": "电影院",
+    "aliases": [
+      "电影院"
+    ],
+    "keywords": [
+      "电影院",
+      "视听演艺娱乐",
+      "观影",
+      "放映",
+      "票务",
+      "电影"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 358,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "视听演艺娱乐",
+    "level3_name": "",
+    "category_name": "私人影院",
+    "aliases": [
+      "私人影院"
+    ],
+    "keywords": [
+      "私人影院",
+      "视听演艺娱乐",
+      "观影",
+      "放映",
+      "票务",
+      "电影"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 359,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "视听演艺娱乐",
+    "level3_name": "",
+    "category_name": "点播影院",
+    "aliases": [
+      "点播影院"
+    ],
+    "keywords": [
+      "点播影院",
+      "视听演艺娱乐",
+      "观影",
+      "放映",
+      "票务",
+      "电影"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 360,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "视听演艺娱乐",
+    "level3_name": "",
+    "category_name": "汽车影院",
+    "aliases": [
+      "汽车影院"
+    ],
+    "keywords": [
+      "汽车影院",
+      "视听演艺娱乐",
+      "观影",
+      "放映",
+      "票务",
+      "电影"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 361,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "视听演艺娱乐",
+    "level3_name": "",
+    "category_name": "录音棚",
+    "aliases": [
+      "录音棚"
+    ],
+    "keywords": [
+      "录音棚",
+      "视听演艺娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 362,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "视听演艺娱乐",
+    "level3_name": "",
+    "category_name": "脱口秀剧场",
+    "aliases": [
+      "脱口秀剧场"
+    ],
+    "keywords": [
+      "脱口秀剧场",
+      "视听演艺娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 363,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "视听演艺娱乐",
+    "level3_name": "",
+    "category_name": "相声社",
+    "aliases": [
+      "相声社"
+    ],
+    "keywords": [
+      "相声社",
+      "视听演艺娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 364,
+    "level1_name": "娱乐休闲行业",
+    "level2_name": "视听演艺娱乐",
+    "level3_name": "",
+    "category_name": "小剧场",
+    "aliases": [
+      "小剧场"
+    ],
+    "keywords": [
+      "小剧场",
+      "视听演艺娱乐"
+    ],
+    "scene_words": [
+      "到店体验",
+      "休闲娱乐",
+      "社交消费"
+    ]
+  },
+  {
+    "category_id": 365,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "机动车销售",
+    "level3_name": "",
+    "category_name": "汽车4S店",
+    "aliases": [
+      "汽车4S",
+      "汽车4S店"
+    ],
+    "keywords": [
+      "汽车4S店",
+      "机动车销售",
+      "汽车4S"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 366,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "机动车销售",
+    "level3_name": "",
+    "category_name": "新能源汽车体验店",
+    "aliases": [
+      "新能源汽车体验",
+      "新能源汽车体验店"
+    ],
+    "keywords": [
+      "新能源汽车体验店",
+      "机动车销售",
+      "新能源汽车体验"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 367,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "机动车销售",
+    "level3_name": "",
+    "category_name": "二手车行",
+    "aliases": [
+      "二手车行"
+    ],
+    "keywords": [
+      "二手车行",
+      "机动车销售"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 368,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "机动车销售",
+    "level3_name": "",
+    "category_name": "平行进口车门店",
+    "aliases": [
+      "平行进口车",
+      "平行进口车门店"
+    ],
+    "keywords": [
+      "平行进口车门店",
+      "机动车销售",
+      "平行进口车"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 369,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "机动车销售",
+    "level3_name": "",
+    "category_name": "摩托车专卖店",
+    "aliases": [
+      "摩托车",
+      "摩托车专卖店"
+    ],
+    "keywords": [
+      "摩托车专卖店",
+      "机动车销售",
+      "摩托车"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 370,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "机动车销售",
+    "level3_name": "",
+    "category_name": "房车销售门店",
+    "aliases": [
+      "房车销售",
+      "房车销售门店"
+    ],
+    "keywords": [
+      "房车销售门店",
+      "机动车销售",
+      "房车销售"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 371,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "非机动车销售",
+    "level3_name": "",
+    "category_name": "电动车专卖店",
+    "aliases": [
+      "电动车",
+      "电动车专卖店"
+    ],
+    "keywords": [
+      "电动车专卖店",
+      "非机动车销售",
+      "电动车"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 372,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "非机动车销售",
+    "level3_name": "",
+    "category_name": "自行车专卖店",
+    "aliases": [
+      "自行车",
+      "自行车专卖店"
+    ],
+    "keywords": [
+      "自行车专卖店",
+      "非机动车销售",
+      "自行车"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 373,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "非机动车销售",
+    "level3_name": "",
+    "category_name": "平衡车/滑板车专卖店",
+    "aliases": [
+      "平衡车/滑板车",
+      "平衡车",
+      "滑板车",
+      "滑板车专卖店"
+    ],
+    "keywords": [
+      "平衡车",
+      "滑板车专卖店",
+      "非机动车销售",
+      "平衡车/滑板车",
+      "滑板车"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 374,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "车辆配件销售",
+    "level3_name": "",
+    "category_name": "汽车配件店",
+    "aliases": [
+      "汽车配件",
+      "汽车配件店"
+    ],
+    "keywords": [
+      "汽车配件店",
+      "车辆配件销售",
+      "汽车配件"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 375,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "车辆配件销售",
+    "level3_name": "",
+    "category_name": "汽车用品店",
+    "aliases": [
+      "汽车用品",
+      "汽车用品店"
+    ],
+    "keywords": [
+      "汽车用品店",
+      "车辆配件销售",
+      "汽车用品"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 376,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "车辆配件销售",
+    "level3_name": "",
+    "category_name": "轮胎专卖店",
+    "aliases": [
+      "轮胎",
+      "轮胎专卖店"
+    ],
+    "keywords": [
+      "轮胎专卖店",
+      "车辆配件销售",
+      "轮胎"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 377,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "车辆配件销售",
+    "level3_name": "",
+    "category_name": "汽车改装配件店",
+    "aliases": [
+      "汽车改装配件",
+      "汽车改装配件店"
+    ],
+    "keywords": [
+      "汽车改装配件店",
+      "车辆配件销售",
+      "汽车改装配件"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 378,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "车辆配件销售",
+    "level3_name": "",
+    "category_name": "摩托车/电动车配件店",
+    "aliases": [
+      "摩托车/电动车配件",
+      "摩托车",
+      "电动车配件",
+      "电动车配件店"
+    ],
+    "keywords": [
+      "摩托车",
+      "电动车配件店",
+      "车辆配件销售",
+      "摩托车/电动车配件",
+      "电动车配件"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 379,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "汽车维保服务",
+    "level3_name": "",
+    "category_name": "汽车维修厂",
+    "aliases": [
+      "汽车维修厂"
+    ],
+    "keywords": [
+      "汽车维修厂",
+      "汽车维保服务",
+      "检修",
+      "故障",
+      "维保",
+      "配件"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 380,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "汽车维保服务",
+    "level3_name": "",
+    "category_name": "汽车保养门店",
+    "aliases": [
+      "汽车保养",
+      "汽车保养门店"
+    ],
+    "keywords": [
+      "汽车保养门店",
+      "汽车维保服务",
+      "汽车保养"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 381,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "汽车维保服务",
+    "level3_name": "",
+    "category_name": "汽车美容店",
+    "aliases": [
+      "汽车美容",
+      "汽车美容店"
+    ],
+    "keywords": [
+      "汽车美容店",
+      "汽车维保服务",
+      "汽车美容",
+      "护理",
+      "皮肤",
+      "项目",
+      "到店"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 382,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "汽车维保服务",
+    "level3_name": "",
+    "category_name": "洗车店",
+    "aliases": [
+      "洗车",
+      "洗车店"
+    ],
+    "keywords": [
+      "洗车店",
+      "汽车维保服务",
+      "洗车",
+      "汽车清洗",
+      "精洗",
+      "内饰",
+      "美容"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 383,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "汽车维保服务",
+    "level3_name": "",
+    "category_name": "汽车贴膜店",
+    "aliases": [
+      "汽车贴膜",
+      "汽车贴膜店"
+    ],
+    "keywords": [
+      "汽车贴膜店",
+      "汽车维保服务",
+      "汽车贴膜"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 384,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "汽车维保服务",
+    "level3_name": "",
+    "category_name": "汽车改装店",
+    "aliases": [
+      "汽车改装",
+      "汽车改装店"
+    ],
+    "keywords": [
+      "汽车改装店",
+      "汽车维保服务",
+      "汽车改装"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 385,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "汽车维保服务",
+    "level3_name": "",
+    "category_name": "汽车钣金喷漆店",
+    "aliases": [
+      "汽车钣金喷漆",
+      "汽车钣金喷漆店"
+    ],
+    "keywords": [
+      "汽车钣金喷漆店",
+      "汽车维保服务",
+      "汽车钣金喷漆"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 386,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "汽车维保服务",
+    "level3_name": "",
+    "category_name": "汽车救援服务站",
+    "aliases": [
+      "汽车救援",
+      "汽车救援服务站"
+    ],
+    "keywords": [
+      "汽车救援服务站",
+      "汽车维保服务",
+      "汽车救援"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 387,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "两轮车维保服务",
+    "level3_name": "",
+    "category_name": "电动车维修店",
+    "aliases": [
+      "电动车维修",
+      "电动车维修店"
+    ],
+    "keywords": [
+      "电动车维修店",
+      "两轮车维保服务",
+      "电动车维修",
+      "检修",
+      "故障",
+      "维保",
+      "配件"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 388,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "两轮车维保服务",
+    "level3_name": "",
+    "category_name": "摩托车维修店",
+    "aliases": [
+      "摩托车维修",
+      "摩托车维修店"
+    ],
+    "keywords": [
+      "摩托车维修店",
+      "两轮车维保服务",
+      "摩托车维修",
+      "检修",
+      "故障",
+      "维保",
+      "配件"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 389,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "两轮车维保服务",
+    "level3_name": "",
+    "category_name": "自行车维修店",
+    "aliases": [
+      "自行车维修",
+      "自行车维修店"
+    ],
+    "keywords": [
+      "自行车维修店",
+      "两轮车维保服务",
+      "自行车维修",
+      "检修",
+      "故障",
+      "维保",
+      "配件"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 390,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "两轮车维保服务",
+    "level3_name": "",
+    "category_name": "电动车换电站",
+    "aliases": [
+      "电动车换电站"
+    ],
+    "keywords": [
+      "电动车换电站",
+      "两轮车维保服务"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 391,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "驾驶培训",
+    "level3_name": "",
+    "category_name": "机动车驾校",
+    "aliases": [
+      "机动车驾校"
+    ],
+    "keywords": [
+      "机动车驾校",
+      "驾驶培训"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 392,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "驾驶培训",
+    "level3_name": "",
+    "category_name": "摩托车驾校",
+    "aliases": [
+      "摩托车驾校"
+    ],
+    "keywords": [
+      "摩托车驾校",
+      "驾驶培训"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 393,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "交通场站服务",
+    "level3_name": "",
+    "category_name": "停车场服务站",
+    "aliases": [
+      "停车场",
+      "停车场服务站"
+    ],
+    "keywords": [
+      "停车场服务站",
+      "交通场站服务",
+      "停车场"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 394,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "交通场站服务",
+    "level3_name": "",
+    "category_name": "加油站",
+    "aliases": [
+      "加油站"
+    ],
+    "keywords": [
+      "加油站",
+      "交通场站服务"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 395,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "交通场站服务",
+    "level3_name": "",
+    "category_name": "加气站",
+    "aliases": [
+      "加气站"
+    ],
+    "keywords": [
+      "加气站",
+      "交通场站服务"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 396,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "交通场站服务",
+    "level3_name": "",
+    "category_name": "充电站/换电站",
+    "aliases": [
+      "充电站",
+      "换电站"
+    ],
+    "keywords": [
+      "充电站",
+      "换电站",
+      "交通场站服务"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 397,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "交通场站服务",
+    "level3_name": "",
+    "category_name": "物流运输公司门店",
+    "aliases": [
+      "物流运输公司",
+      "物流运输公司门店"
+    ],
+    "keywords": [
+      "物流运输公司门店",
+      "交通场站服务",
+      "物流运输公司"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 398,
+    "level1_name": "汽车与交通行业",
+    "level2_name": "交通场站服务",
+    "level3_name": "",
+    "category_name": "货运代理门店",
+    "aliases": [
+      "货运代理",
+      "货运代理门店"
+    ],
+    "keywords": [
+      "货运代理门店",
+      "交通场站服务",
+      "货运代理"
+    ],
+    "scene_words": [
+      "到店服务",
+      "车辆相关",
+      "交通配套"
+    ]
+  },
+  {
+    "category_id": 399,
+    "level1_name": "政企办公",
+    "level2_name": "",
+    "level3_name": "",
+    "category_name": "企业临街独栋总部/品牌展厅",
+    "aliases": [
+      "企业临街独栋总部",
+      "品牌展厅"
+    ],
+    "keywords": [
+      "企业临街独栋总部",
+      "品牌展厅"
+    ],
+    "scene_words": []
+  },
+  {
+    "category_id": 400,
+    "level1_name": "政企办公",
+    "level2_name": "",
+    "level3_name": "",
+    "category_name": "产业园区招商中心/服务中心",
+    "aliases": [
+      "产业园区招商中心/",
+      "产业园区招商",
+      "产业园区招商中心",
+      "服务",
+      "服务中心"
+    ],
+    "keywords": [
+      "产业园区招商中心",
+      "服务中心",
+      "产业园区招商中心/",
+      "产业园区招商",
+      "服务"
+    ],
+    "scene_words": []
+  },
+  {
+    "category_id": 401,
+    "level1_name": "政企办公",
+    "level2_name": "",
+    "level3_name": "",
+    "category_name": "临街联合办公空间/创业孵化器",
+    "aliases": [
+      "临街联合办公空间",
+      "创业孵化器"
+    ],
+    "keywords": [
+      "临街联合办公空间",
+      "创业孵化器"
+    ],
+    "scene_words": []
+  },
+  {
+    "category_id": 402,
+    "level1_name": "政企办公",
+    "level2_name": "",
+    "level3_name": "",
+    "category_name": "街道/社区便民服务中心",
+    "aliases": [
+      "街道/社区便民",
+      "街道",
+      "社区便民",
+      "社区便民服务中心"
+    ],
+    "keywords": [
+      "街道",
+      "社区便民服务中心",
+      "街道/社区便民",
+      "社区便民"
+    ],
+    "scene_words": []
+  },
+  {
+    "category_id": 403,
+    "level1_name": "政企办公",
+    "level2_name": "",
+    "level3_name": "",
+    "category_name": "公园/景区游客服务中心",
+    "aliases": [
+      "公园/景区游客",
+      "公园",
+      "景区游客",
+      "景区游客服务中心"
+    ],
+    "keywords": [
+      "公园",
+      "景区游客服务中心",
+      "公园/景区游客",
+      "景区游客"
+    ],
+    "scene_words": []
+  },
+  {
+    "category_id": 404,
+    "level1_name": "政企办公",
+    "level2_name": "",
+    "level3_name": "",
+    "category_name": "市政便民服务网点（水电/燃气/供暖营业厅）",
+    "aliases": [
+      "市政便民服务网点（水电",
+      "燃气",
+      "供暖营业厅）"
+    ],
+    "keywords": [
+      "市政便民服务网点（水电",
+      "燃气",
+      "供暖营业厅）"
+    ],
+    "scene_words": []
+  },
+  {
+    "category_id": 405,
+    "level1_name": "政企办公",
+    "level2_name": "",
+    "level3_name": "",
+    "category_name": "汽车站/火车站/地铁站临街服务网点",
+    "aliases": [
+      "汽车站",
+      "火车站",
+      "地铁站临街服务网点"
+    ],
+    "keywords": [
+      "汽车站",
+      "火车站",
+      "地铁站临街服务网点"
+    ],
+    "scene_words": []
+  }
+]

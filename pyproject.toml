@@ -1,0 +1,23 @@
+[project]
+name = "rag-evaluation"
+version = "0.1.0"
+description = "RAG 检索系统评估 — 门店招牌案例检索，含 embedding / 向量检索 / 评估指标"
+requires-python = ">=3.10"
+dependencies = [
+    "sentence-transformers>=3.0.0",
+    "faiss-cpu>=1.8.0",
+    "numpy>=1.24.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+# 国内网络无法直接访问 HuggingFace 时使用 ModelScope 下载模型（一次性）
+download = [
+    "modelscope>=1.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

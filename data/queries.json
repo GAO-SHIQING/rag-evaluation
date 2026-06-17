@@ -1,0 +1,122 @@
+[
+  {
+    "query_id": "q001",
+    "query_text": "火锅店"
+  },
+  {
+    "query_id": "q002",
+    "query_text": "奶茶店招牌"
+  },
+  {
+    "query_id": "q003",
+    "query_text": "24小时便利店"
+  },
+  {
+    "query_id": "q004",
+    "query_text": "汽车4S店门头"
+  },
+  {
+    "query_id": "q005",
+    "query_text": "理发店"
+  },
+  {
+    "query_id": "q006",
+    "query_text": "日料店门头设计"
+  },
+  {
+    "query_id": "q007",
+    "query_text": "温暖的店铺外观"
+  },
+  {
+    "query_id": "q008",
+    "query_text": "高端商务场所"
+  },
+  {
+    "query_id": "q009",
+    "query_text": "年轻人喜欢的潮流店铺"
+  },
+  {
+    "query_id": "q010",
+    "query_text": "适合约会的餐厅"
+  },
+  {
+    "query_id": "q011",
+    "query_text": "喝咖啡的地方"
+  },
+  {
+    "query_id": "q012",
+    "query_text": "小孩子玩的地方"
+  },
+  {
+    "query_id": "q013",
+    "query_text": "日式拉面店"
+  },
+  {
+    "query_id": "q014",
+    "query_text": "简餐"
+  },
+  {
+    "query_id": "q015",
+    "query_text": "烧烤"
+  },
+  {
+    "query_id": "q016",
+    "query_text": "酒吧"
+  },
+  {
+    "query_id": "q017",
+    "query_text": "养生会所"
+  },
+  {
+    "query_id": "q018",
+    "query_text": "简约风店铺"
+  },
+  {
+    "query_id": "q019",
+    "query_text": "宠物店"
+  },
+  {
+    "query_id": "q020",
+    "query_text": "SPA"
+  },
+  {
+    "query_id": "q021",
+    "query_text": "门头"
+  },
+  {
+    "query_id": "q022",
+    "query_text": "吃饭的地方"
+  },
+  {
+    "query_id": "q023",
+    "query_text": "住宿"
+  },
+  {
+    "query_id": "q024",
+    "query_text": "买东西"
+  },
+  {
+    "query_id": "q025",
+    "query_text": "玩"
+  },
+  {
+    "query_id": "q026",
+    "query_text": "工业风健身房"
+  },
+  {
+    "query_id": "q027",
+    "query_text": "国潮奶茶店"
+  },
+  {
+    "query_id": "q028",
+    "query_text": "景区里的咖啡店"
+  },
+  {
+    "query_id": "q029",
+    "query_text": "社区里的理发店"
+  },
+  {
+    "query_id": "q030",
+    "query_text": "高端日料餐厅"
+  }
+]
