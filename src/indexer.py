@@ -102,23 +102,66 @@ def save_index(
     vectors: np.ndarray,
     meta: Dict,
     save_dir: Path,
-) -> Tuple[Path, Path]:
-    """保存向量矩阵与元数据到文件。
+) -> Tuple[Path, Path, Path]:
+    """保存向量矩阵、FAISS 索引与元数据到文件。
 
     Returns:
-        (vectors_path, meta_path)
+        (vectors_path, meta_path, faiss_path)
     """
     save_dir.mkdir(parents=True, exist_ok=True)
     vectors_path = save_dir / "vectors.npy"
     meta_path = save_dir / "meta.json"
+    faiss_path = save_dir / "index.faiss"
 
-    np.save(str(vectors_path), vectors.astype(np.float32, copy=False))
+    vectors = vectors.astype(np.float32, copy=False)
+    np.save(str(vectors_path), vectors)
+    faiss_index = build_faiss_index(vectors)
+    write_faiss_index(faiss_index, faiss_path)
     meta_path.write_text(
         json.dumps(meta, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
 
-    return vectors_path, meta_path
+    return vectors_path, meta_path, faiss_path
+
+
+def build_faiss_index(vectors: np.ndarray):
+    """基于已归一化向量构建 FAISS 内积索引。"""
+    if vectors.ndim != 2:
+        raise ValueError("向量矩阵格式错误，期望二维数组。")
+
+    import faiss
+
+    matrix = np.ascontiguousarray(vectors.astype(np.float32, copy=False))
+    index = faiss.IndexFlatIP(matrix.shape[1])
+    index.add(matrix)
+    return index
+
+
+def write_faiss_index(index, path: Path) -> None:
+    """将 FAISS 索引写入磁盘。"""
+    import faiss
+
+    faiss.write_index(index, str(path))
+
+
+def load_faiss_index(
+    faiss_path: Path,
+    expected_dim: Optional[int] = None,
+    expected_count: Optional[int] = None,
+):
+    """加载 FAISS 索引并校验维度/条数。"""
+    if not faiss_path.exists():
+        raise FileNotFoundError(f"FAISS 索引文件不存在: {faiss_path}")
+
+    import faiss
+
+    index = faiss.read_index(str(faiss_path))
+    if expected_dim is not None and int(index.d) != int(expected_dim):
+        raise ValueError(f"FAISS 索引维度不一致: index={index.d}, expected={expected_dim}")
+    if expected_count is not None and int(index.ntotal) != int(expected_count):
+        raise ValueError(f"FAISS 索引条数不一致: index={index.ntotal}, expected={expected_count}")
+    return index
 
 
 def load_index(

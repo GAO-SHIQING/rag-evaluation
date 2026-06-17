@@ -41,8 +41,9 @@ def cmd_index(args):
         batch_size=args.batch_size,
     )
 
-    vectors_path, meta_path = save_index(vectors, meta, output_dir)
+    vectors_path, meta_path, faiss_path = save_index(vectors, meta, output_dir)
     print(f"向量文件: {vectors_path}  ({vectors.shape})")
+    print(f"FAISS索引: {faiss_path}")
     print(f"元数据:   {meta_path}  ({len(items)} items)")
     print("完成。")
 
@@ -52,12 +53,14 @@ def cmd_search(args):
     data_dir = _resolve_data_dir(args.index_dir or "")
     vectors_path = data_dir / "vectors.npy"
     meta_path = data_dir / "meta.json"
+    faiss_path = data_dir / "index.faiss"
     rules_path = Path(args.rules) if args.rules else None
 
     results = retrieve(
         query=args.query,
         vectors_path=vectors_path,
         meta_path=meta_path,
+        faiss_index_path=faiss_path,
         model_name=args.model,
         top_k=args.top_k,
         enable_query_fusion=not args.no_fusion,
@@ -84,6 +87,7 @@ def cmd_evaluate(args):
     data_dir = _resolve_data_dir(args.index_dir or "")
     vectors_path = data_dir / "vectors.npy"
     meta_path = data_dir / "meta.json"
+    faiss_path = data_dir / "index.faiss"
     rules_path = Path(args.rules) if args.rules else None
 
     # 加载 queries
@@ -102,6 +106,7 @@ def cmd_evaluate(args):
 
     print(f"查询数: {len(queries)}, 标注数: {len(qrels)}")
     print(f"向量索引: {vectors_path}")
+    print(f"FAISS索引: {faiss_path}")
     print(f"模型: {args.model}")
 
     if not args.no_fusion:
@@ -116,6 +121,7 @@ def cmd_evaluate(args):
             query=text,
             vectors_path=vectors_path,
             meta_path=meta_path,
+            faiss_index_path=faiss_path,
             model_name=args.model,
             top_k=args.top_k,
             enable_query_fusion=not args.no_fusion,

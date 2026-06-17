@@ -2,6 +2,33 @@
 
 > 门店招牌案例检索 — embedding → 向量检索 → 评估指标
 
+## Workflow
+
+```mermaid
+graph TD
+    START((START)) --> index[index_node<br/>分类目文本构造 + BGE 向量编码]
+    index --> persist[persist_node<br/>写入 vectors.npy / index.faiss / meta.json]
+    persist --> search[search_node<br/>用户 query 编码 + FAISS IndexFlatIP 检索]
+    search --> fusion{启用查询融合?}
+    fusion -->|yes| parse[parse_node<br/>规则解析行业 / 风格 / 门头关键词]
+    parse --> rerank[fusion_rank_node<br/>多路 query 加权打分]
+    fusion -->|no| topk[topk_node<br/>单向量 Top-K 排序]
+    rerank --> topk
+    topk --> evaluate[evaluate_node<br/>Recall@5 / MRR / NDCG@5]
+    evaluate --> report[report_node<br/>实验对比 + 失败案例分析]
+    report --> END((END))
+```
+
+节点职责：
+
+- `index`: 读取 `categories.json`，构造包含类目、行业、业态、别名和关键词的候选文本，并用 BGE 模型编码。
+- `persist`: 保存归一化向量矩阵、FAISS `IndexFlatIP` 索引和元数据，形成可复用的离线检索资产。
+- `search`: 对用户 query 编码；单向量 baseline 直接走 FAISS 内积检索，内积等价于余弦相似度。
+- `parse`: 在启用融合时，根据 `vector_matcher_rules.json` 提取行业、风格、门头等结构化片段。
+- `fusion_rank`: 对 raw / keyword / industry 多路 query 做加权打分，用于对比规则融合是否带来收益。
+- `evaluate`: 基于 `queries.json` 和 `qrels.json` 计算 Recall@5、MRR、NDCG@5。
+- `report`: 输出实验指标、对比结论和失败案例，服务于项目展示和后续调优。
+
 ## 概述
 
 独立 Python 项目，从 ComfyUI-QING「向量匹配」节点提取核心检索逻辑，加上评估层，实现可量化、可调优的 RAG 检索能力证明。
@@ -20,7 +47,7 @@ graph LR
         A[categories.json] --> B[候选文本构造]
         B --> C[BGE embedding]
         C --> D[FAISS IndexFlatIP]
-        D --> E[(vectors.npy + meta.json)]
+        D --> E[(index.faiss + vectors.npy + meta.json)]
     end
 
     subgraph 检索
@@ -88,6 +115,7 @@ rag-evaluation/
 ├── data/
 │   ├── categories.json             # 405 条分类目（7 行业）
 │   ├── vector_matcher_rules.json   # 规则配置（与 ComfyUI-QING 兼容）
+│   ├── index.faiss                 # FAISS IndexFlatIP 检索索引
 │   ├── vectors.npy                 # 向量矩阵 (405 × 768)
 │   ├── meta.json                   # 元数据
 │   ├── queries.json                # 30 条标注 query
@@ -103,7 +131,8 @@ rag-evaluation/
 │   └── baseline_vs_fusion.py       # 对比实验脚本
 ├── output/                         # 实验结果
 └── tests/
-    └── test_evaluator.py           # 评估指标单元测试 (14 PASS)
+    ├── test_evaluator.py           # 评估指标单元测试
+    └── test_faiss_index.py         # FAISS 索引持久化与检索测试
 ```
 
 ---
@@ -116,7 +145,7 @@ rag-evaluation/
 |------|------|
 | 数据集 | 30 条标注 query × 405 个分类目 |
 | Embedding 模型 | `BAAI/bge-base-zh-v1.5` (768 维) |
-| 向量存储 | FAISS `IndexFlatIP`（暴力搜索） |
+| 向量存储 | FAISS `IndexFlatIP`（单向量检索）+ `vectors.npy`（查询融合加权打分） |
 | 相似度 | 余弦相似度（向量已 L2 归一化，内积 = 余弦） |
 | Query 类型 | 精确匹配 5 + 语义相似 8 + 歧义 7 + 短 query 5 + 跨领域 5 |
 | 评估截断 | k=5 |
