@@ -6,16 +6,16 @@
 
 ```mermaid
 graph TD
-    START((START)) --> index[index_node<br/>分类目文本构造 + BGE 向量编码]
-    index --> persist[persist_node<br/>写入 vectors.npy / index.faiss / meta.json]
-    persist --> search[search_node<br/>用户 query 编码 + FAISS IndexFlatIP 检索]
-    search --> fusion{启用查询融合?}
-    fusion -->|yes| parse[parse_node<br/>规则解析行业 / 风格 / 门头关键词]
-    parse --> rerank[fusion_rank_node<br/>多路 query 加权打分]
-    fusion -->|no| topk[topk_node<br/>单向量 Top-K 排序]
+    START((START)) --> index["index_node<br>分类目文本构造和 BGE 向量编码"]
+    index --> persist["persist_node<br>写入 vectors.npy、index.faiss、meta.json"]
+    persist --> search["search_node<br>用户 query 编码和 FAISS 检索"]
+    search --> fusion{"启用查询融合"}
+    fusion -->|"是"| parse["parse_node<br>规则解析行业、风格、门头关键词"]
+    parse --> rerank["fusion_rank_node<br>多路 query 加权打分"]
+    fusion -->|"否"| topk["topk_node<br>单向量 Top-K 排序"]
     rerank --> topk
-    topk --> evaluate[evaluate_node<br/>Recall@5 / MRR / NDCG@5]
-    evaluate --> report[report_node<br/>实验对比 + 失败案例分析]
+    topk --> evaluate["evaluate_node<br>Recall@5、MRR、NDCG@5"]
+    evaluate --> report["report_node<br>实验对比和失败案例分析"]
     report --> END((END))
 ```
 
@@ -43,28 +43,28 @@ graph TD
 
 ```mermaid
 graph LR
-    subgraph 索引构建
-        A[categories.json] --> B[候选文本构造]
-        B --> C[BGE embedding]
-        C --> D[FAISS IndexFlatIP]
-        D --> E[(index.faiss + vectors.npy + meta.json)]
+    subgraph index_build["索引构建"]
+        A["categories.json"] --> B["候选文本构造"]
+        B --> C["BGE embedding"]
+        C --> D["FAISS IndexFlatIP"]
+        D --> E[("index.faiss、vectors.npy、meta.json")]
     end
 
-    subgraph 检索
-        F[用户 query] --> G[文本规范化]
-        G --> H{规则可用?}
-        H -->|是| I[字段提取 + 多路查询融合]
-        H -->|否| J[单向量编码]
-        I --> K[加权余弦相似度]
+    subgraph retrieval["检索"]
+        F["用户 query"] --> G["文本规范化"]
+        G --> H{"规则可用"}
+        H -->|"是"| I["字段提取和多路查询融合"]
+        H -->|"否"| J["单向量编码"]
+        I --> K["加权余弦相似度"]
         J --> K
-        K --> L[Top-K 排序 + 去重]
+        K --> L["Top-K 排序和去重"]
     end
 
-    subgraph 评估
-        M[(queries.json)] --> N[逐条检索]
-        N --> O[Recall@5 / MRR / NDCG@5]
-        P[(qrels.json)] --> O
-        O --> Q[评估报告]
+    subgraph evaluation["评估"]
+        M[("queries.json")] --> N["逐条检索"]
+        N --> O["Recall@5、MRR、NDCG@5"]
+        P[("qrels.json")] --> O
+        O --> Q["评估报告"]
     end
 
     E --> K
